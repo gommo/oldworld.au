@@ -5,5 +5,3 @@ private/
 .DS_Store
 .claude/settings.local.json
 
-# Players' army photos: keep out of the public repo until each player has given permission
-design/gallery/
