@@ -21,7 +21,7 @@ Astro static site, built the same way as `owr-website` but on current versions. 
 - **Contentful-ready:** `src/lib/contentful.ts` (null-safe client, same pattern as owr-website) and `src/lib/contentful-types.ts` (planned `page` and `galleryFeature` types). Moving content to Contentful means swapping the collection loader; pages only read title, summary and body.
 - **Images:** `public/images/` (`brand/`, `gallery/`). Featured army photos are listed in `src/data/gallery.ts`, shaped like OWR's `/api/v1/landing/galleries` response.
 - **Links:** external links and OWR URLs live in `src/lib/links.ts`. Internal links always end in `/`. OWR app links (`oldworldrankings.com`, no www) have no trailing slash. External links get `target="_blank" rel="noopener noreferrer"`.
-- **DRAFT stamp:** `SITE_IS_DRAFT` in `src/lib/site.ts` puts a DRAFT watermark on every page and sets `noindex`. Set it to `false` at launch.
+- **DRAFT stamp:** `SITE_IS_DRAFT` in `src/lib/site.ts` puts a DRAFT watermark on every page, sets `noindex`, and makes `robots.txt` (`src/pages/robots.txt.ts`) disallow all crawlers. Set it to `false` at launch.
 - **Dashes:** `tools/check-dashes.mjs` fails the build on any em or en dash in `src/` or `docs/`.
 - **Hosting:** Netlify (`netlify.toml`), publish `dist/`.
 
