@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  /* Green & Gold: Australian national sporting colours */
+  --color-au-green: #00843d;
+  --color-au-green-deep: #00592b;
+  --color-au-gold: #ffc72c;
+  --color-au-ink: #0d2419;
+  --color-au-mist: #f5f7f3;
+  --color-au-line: #d3ddd5;
+  --color-au-muted: #4a6155;
+
+  --font-sans: "Barlow", system-ui, sans-serif;
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+}
+
+a {
+  text-decoration-line: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--color-au-mist);
+  color: var(--color-au-ink);
+}
+
+/* Rendered docs/ markdown. Kept here rather than a typography plugin so it matches the site exactly. */
+.doc-body {
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  max-width: 72ch;
+}
+.doc-body > * + * { margin-top: 1rem; }
+.doc-body h2, .doc-body h3, .doc-body h4 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .01em;
+  line-height: 1.1;
+  margin-top: 2.25rem;
+}
+.doc-body h2 { font-size: 1.9rem; color: var(--color-au-green-deep); }
+.doc-body h3 { font-size: 1.4rem; }
+.doc-body h4 { font-size: 1.15rem; }
+.doc-body a { color: var(--color-au-green-deep); text-decoration-line: underline; text-underline-offset: 3px; }
+.doc-body a:hover { color: var(--color-au-green); }
+.doc-body ul, .doc-body ol { padding-left: 1.4rem; }
+.doc-body ul { list-style: disc; }
+.doc-body ol { list-style: decimal; }
+.doc-body li + li { margin-top: .35rem; }
+.doc-body li > ul, .doc-body li > ol { margin-top: .35rem; }
+.doc-body blockquote {
+  border-left: 5px solid var(--color-au-gold);
+  background: #fff8e1;
+  padding: .85rem 1.1rem;
+  border-radius: 2px;
+}
+.doc-body code { background: #e7efe8; padding: .1em .35em; border-radius: 3px; font-size: .92em; }
+.doc-body table { width: 100%; border-collapse: collapse; font-size: .95rem; display: block; overflow-x: auto; }
+.doc-body th, .doc-body td { border-bottom: 1px solid var(--color-au-line); padding: .55rem .7rem; text-align: left; vertical-align: top; }
+.doc-body th { font-weight: 600; background: #e7efe8; }
+.doc-body hr { border: 0; border-top: 1px solid var(--color-au-line); }
+.doc-body input[type="checkbox"] { margin-right: .4rem; accent-color: var(--color-au-green); }
+.doc-body li:has(> input[type="checkbox"]) { list-style: none; margin-left: -1.4rem; }

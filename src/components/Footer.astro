@@ -1,0 +1,17 @@
+---
+import { COMMUNITY_LINKS } from '../lib/links';
+---
+
+<footer class="bg-au-ink text-sm text-white/85">
+  <div class="mx-auto grid max-w-6xl gap-8 px-4 py-10 md:grid-cols-[1.4fr_1fr]">
+    <div class="space-y-3">
+      <p><b class="text-white">Old World Australia</b> is an independent, volunteer-run community organisation. Army photos by their painters, from Old World Rankings galleries.</p>
+      <p>Not affiliated with Games Workshop. Warhammer: The Old World and its logo are trademarks of Games Workshop Ltd.</p>
+    </div>
+    <ul class="grid grid-cols-2 gap-x-6 gap-y-1.5">
+      {COMMUNITY_LINKS.map((l) => (
+        <li><a href={l.href} target="_blank" rel="noopener noreferrer" class="hover:text-au-gold">{l.label}</a></li>
+      ))}
+    </ul>
+  </div>
+</footer>

@@ -1,0 +1,60 @@
+---
+import GalleryFigure from '../GalleryFigure.astro';
+import { GALLERY } from '../../data/gallery';
+import { AU_FACEBOOK } from '../../lib/links';
+
+const doors = [
+  {
+    title: 'Masters',
+    text: 'How to qualify for the standard and Battle March Masters, the format, and who hosts next.',
+    cta: 'Masters series',
+    href: '/docs/seasons/masters/',
+    photo: GALLERY.ogres,
+    alt: 'Painted Ogre Kingdoms army deployed on a table',
+  },
+  {
+    title: 'National Team',
+    text: 'Representing Australia at the WTC: selection, captaincy, costs and how to put your hand up.',
+    cta: 'Team Australia',
+    href: '/docs/national-team/wtc/',
+    photo: GALLERY.empire,
+    alt: 'Empire general on a griffon against a black backdrop',
+  },
+  {
+    title: 'Committee',
+    text: 'Who runs it, how decisions get made, and the constitution and policies behind it all.',
+    cta: 'Policies',
+    href: '/docs/',
+    photo: GALLERY.darkElves,
+    alt: 'Painted Dark Elf army laid out on a desk',
+  },
+  {
+    title: 'Community',
+    text: 'Find your local scene: Discord, Facebook groups, podcasts and clubs in every state.',
+    cta: 'Get connected',
+    href: AU_FACEBOOK,
+    external: true,
+    photo: GALLERY.orcs,
+    alt: 'Goblin wolf riders and characters on display terrain',
+  },
+];
+---
+
+<section class="py-16">
+  <div class="mx-auto grid max-w-6xl gap-[18px] px-4 sm:grid-cols-2 lg:grid-cols-4">
+    {doors.map((d) => (
+      <a
+        href={d.href}
+        {...(d.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+        class="group flex min-w-0 flex-col overflow-hidden rounded-[3px] border border-au-line bg-white focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-au-gold"
+      >
+        <GalleryFigure photo={d.photo} alt={d.alt} class="aspect-[4/3] border-b-[6px] border-au-green transition-colors group-hover:border-au-gold motion-reduce:transition-none" />
+        <div class="flex flex-1 flex-col gap-2 p-5">
+          <h2 class="font-display text-[28px] font-extrabold uppercase leading-none">{d.title}</h2>
+          <p class="text-[15.5px] text-au-muted">{d.text}</p>
+          <span class="mt-auto pt-2 font-semibold text-au-green-deep">{d.cta} →</span>
+        </div>
+      </a>
+    ))}
+  </div>
+</section>

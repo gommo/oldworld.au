@@ -1,0 +1,40 @@
+---
+import { OWR_AU_RANKINGS } from '../lib/links';
+
+const links = [
+  { label: 'Masters', href: '/docs/seasons/masters/' },
+  { label: 'National Team', href: '/docs/national-team/wtc/' },
+  { label: 'Policies', href: '/docs/' },
+];
+---
+
+<header class="sticky top-0 z-40 bg-au-green-deep text-white shadow-[0_2px_0_var(--color-au-gold)]">
+  <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-7 gap-y-2 px-4 py-2.5">
+    <a href="/" class="mr-auto flex items-center gap-3.5 focus-visible:outline-3 focus-visible:outline-au-gold" aria-label="Old World Australia home">
+      <img
+        src="/images/brand/wtow-logo.png"
+        alt="Warhammer: The Old World"
+        width="600"
+        height="148"
+        class="h-auto w-[140px] drop-shadow sm:w-[190px]"
+      />
+      <span class="border-l-2 border-white/35 pl-3.5 font-display text-xl font-extrabold uppercase tracking-[.1em] text-au-gold sm:text-2xl">
+        Australia
+      </span>
+    </a>
+    <nav aria-label="Main">
+      <ul class="flex flex-wrap gap-x-5 gap-y-1 text-[15px] font-semibold">
+        {links.map((l) => (
+          <li>
+            <a href={l.href} class="block border-b-2 border-transparent py-1.5 hover:border-au-gold">{l.label}</a>
+          </li>
+        ))}
+        <li>
+          <a href={OWR_AU_RANKINGS} target="_blank" rel="noopener noreferrer" class="block border-b-2 border-transparent py-1.5 hover:border-au-gold">
+            Rankings <span class="text-au-gold" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>

@@ -24,6 +24,16 @@ Australia has already run two Masters seasons on [Old World Rankings](https://ww
 | [`docs/references.md`](docs/references.md) | Other countries' docs and examples we're learning from |
 | [`meetings/`](meetings/) | Agendas and minutes |
 
+## The website
+
+This repo is also the source of [oldworld.au](https://oldworld.au): an Astro site that publishes everything in `docs/`.
+
+```bash
+pnpm install
+pnpm dev     # http://localhost:5095
+pnpm build   # static site in dist/
+```
+
 ## Get involved
 
 TODO: Discord channel, contact email, how to raise an issue. The website will live at `oldworld.au`.

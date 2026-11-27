@@ -1,0 +1,27 @@
+---
+import type { GalleryFeature } from '../data/gallery';
+
+interface Props {
+  photo: GalleryFeature;
+  alt: string;
+  class?: string;
+  eager?: boolean;
+}
+
+const { photo, alt, class: className, eager = false } = Astro.props;
+---
+
+<figure class:list={['relative m-0 overflow-hidden', className]}>
+  <img
+    src={photo.image_url}
+    alt={alt}
+    width={photo.width}
+    height={photo.height}
+    loading={eager ? 'eager' : 'lazy'}
+    decoding="async"
+    class="h-full w-full object-cover object-[center_70%]"
+  />
+  <figcaption class="absolute bottom-2 left-2 rounded-sm bg-au-ink/75 px-2 py-0.5 text-[11.5px] text-white">
+    {photo.faction_name} · {photo.painter}
+  </figcaption>
+</figure>

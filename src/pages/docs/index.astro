@@ -1,0 +1,32 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { listDocs, SECTIONS } from '../../lib/docs';
+
+const docs = await listDocs();
+const groups = SECTIONS.map((s) => ({ ...s, docs: docs.filter((d) => d.section === s.key) })).filter((g) => g.docs.length);
+---
+
+<Layout title="Policies" description="How Old World Australia runs: seasons, the Masters, the National Team, the committee and our policies.">
+  <section class="bg-au-green text-white">
+    <div class="mx-auto max-w-6xl px-4 py-12">
+      <p class="text-[13px] font-semibold uppercase tracking-[.16em] text-au-gold">Open source, open to comment</p>
+      <h1 class="mt-2 font-display text-5xl font-extrabold uppercase leading-none sm:text-6xl">Policies</h1>
+      <p class="mt-3 max-w-[60ch]">How the Australian scene is run. Drafts are open for discussion and change before they're adopted.</p>
+    </div>
+  </section>
+  <div class="mx-auto grid max-w-6xl gap-10 px-4 py-12 md:grid-cols-2">
+    {groups.map((g) => (
+      <section>
+        <h2 class="mb-3 font-display text-2xl font-extrabold uppercase text-au-green-deep">{g.label}</h2>
+        <ul class="border-t border-au-line">
+          {g.docs.map((d) => (
+            <li class="flex items-center justify-between gap-3 border-b border-au-line py-3">
+              <a href={d.href} class="font-semibold hover:text-au-green">{d.title}</a>
+              {d.draft && <span class="whitespace-nowrap rounded-full border border-au-line px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-au-muted">Draft</span>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Layout>

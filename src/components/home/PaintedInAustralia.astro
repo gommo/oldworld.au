@@ -1,0 +1,26 @@
+---
+import GalleryFigure from '../GalleryFigure.astro';
+import { GALLERY } from '../../data/gallery';
+import { OWR_AU_RANKINGS } from '../../lib/links';
+---
+
+<section class="bg-au-green-deep text-white">
+  <div class="mx-auto grid max-w-6xl items-center gap-9 px-4 py-16 md:grid-cols-[1fr_1.25fr]">
+    <div>
+      <h2 class="font-display text-[clamp(32px,4.5vw,52px)] font-extrabold uppercase leading-[.95]">
+        Painted in <span class="text-au-gold">Australia</span>
+      </h2>
+      <p class="mb-6 mt-3.5 max-w-[46ch] text-white/90">
+        Every army on this site belongs to an Australian player. Share yours in an Old World Rankings gallery and it could feature here.
+      </p>
+      <a href={OWR_AU_RANKINGS} target="_blank" rel="noopener noreferrer" class="inline-block rounded-[3px] bg-au-gold px-5 py-3.5 font-semibold text-au-ink">
+        Browse AU players
+      </a>
+    </div>
+    <div class="grid aspect-[5/4] grid-cols-2 grid-rows-2 gap-2.5">
+      <GalleryFigure photo={GALLERY.woodElves} alt="Wood Elf cavalry unit with banner" class="row-span-2 rounded-[3px]" />
+      <GalleryFigure photo={GALLERY.dwarfs} alt="Full Dwarf army in a wide shot" class="rounded-[3px]" />
+      <GalleryFigure photo={GALLERY.ogres} alt="Ogre Kingdoms army" class="rounded-[3px]" />
+    </div>
+  </div>
+</section>

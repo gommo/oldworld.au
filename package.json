@@ -1,0 +1,26 @@
+{
+  "name": "oldworld-au",
+  "type": "module",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev --port 5095",
+    "check:dashes": "node tools/check-dashes.mjs",
+    "prebuild": "node tools/check-dashes.mjs",
+    "build": "astro build",
+    "preview": "astro preview --port 5095",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/markdown-remark": "^7.3.10",
+    "@astrojs/sitemap": "^3.7.6",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.13",
+    "contentful": "^11.12.10",
+    "tailwindcss": "^4.3.5"
+  },
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=26.13.1"
+  }
+}

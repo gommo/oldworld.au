@@ -2,6 +2,31 @@
 # Never published. Triage what matters into docs/ (anonymised) instead.
 private/
 
-.DS_Store
-.claude/settings.local.json
+# build output
+dist/
 
+# generated types
+.astro/
+
+# dependencies
+node_modules/
+
+# logs
+npm-debug.log*
+pnpm-debug.log*
+
+# environment variables (keys and tokens never go in git)
+.env
+.env.local
+.env.production
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# MCP / local Claude settings
+.mcp.json
+.claude/settings.local.json

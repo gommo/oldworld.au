@@ -1,0 +1,33 @@
+---
+import { GALLERY } from '../../data/gallery';
+import { AU_DISCORD, OWR_AU_RANKINGS } from '../../lib/links';
+
+const photo = GALLERY.dwarfs;
+---
+
+<section
+  class="relative isolate bg-au-green-deep bg-cover bg-[center_60%] text-white"
+  style={`background-image: url('${photo.image_url}')`}
+>
+  <div class="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(0,89,43,.95),rgba(0,132,61,.82))] sm:bg-[linear-gradient(90deg,rgba(0,89,43,.97)_0%,rgba(0,132,61,.88)_45%,rgba(0,132,61,.25)_100%)]"></div>
+  <div class="mx-auto grid max-w-6xl gap-5 px-4 pb-16 pt-14 sm:pb-20 sm:pt-20">
+    <p class="text-[13px] font-semibold uppercase tracking-[.16em] text-au-gold">Competitive Old World in Australia</p>
+    <h1 class="max-w-[13ch] font-display text-[clamp(44px,8vw,96px)] font-extrabold uppercase leading-[.95] text-balance drop-shadow-lg">
+      Home of the Australian Masters
+    </h1>
+    <p class="max-w-[50ch] text-lg sm:text-[19px]">
+      The Masters series, the National Team, and the community committee that runs them. Rankings and results live on Old World Rankings.
+    </p>
+    <div class="mt-2 flex flex-wrap gap-3">
+      <a href={OWR_AU_RANKINGS} target="_blank" rel="noopener noreferrer" class="rounded-[3px] border-2 border-au-gold bg-au-gold px-5 py-3.5 font-semibold text-au-ink focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-au-gold">
+        See the AU rankings
+      </a>
+      <a href={AU_DISCORD} target="_blank" rel="noopener noreferrer" class="rounded-[3px] border-2 border-white px-5 py-3.5 font-semibold focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-au-gold">
+        Join the Discord
+      </a>
+    </div>
+  </div>
+  <a href={photo.url} target="_blank" rel="noopener noreferrer" class="absolute bottom-2.5 right-4 rounded-sm bg-au-ink/70 px-2 py-1 text-xs hover:text-au-gold">
+    {photo.faction_name} by {photo.painter}
+  </a>
+</section>
