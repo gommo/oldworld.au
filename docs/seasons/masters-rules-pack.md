@@ -27,7 +27,7 @@ Like the UK pack, ours should be free for any Australian TO to use and adapt, so
 - **Universal comp:** Grand Melee and Combined Arms from the Matched Play Guide.
 - **Faction comp:** targeted caps on the factions that are over-performing (the UK caps Cathay and Vampire Counts).
 - **Bonus points:** under-performing factions get 2,200 points, with their kill points scaled down by 0.91 so the maximum stays at 2,000.
-- **Decide:** whether we adopt a UK-style comp, which factions and why. Use AU data from OWR, not just the UK's list.
+- **Decide:** whether we adopt a UK-style comp, which factions and why. Base it on Australian results, not just the UK's list.
 
 ## 5. Magic
 
@@ -42,7 +42,7 @@ Like the UK pack, ours should be free for any Australian TO to use and adapt, so
 
 - The UK scores on a 20-0 differential by victory point margin. Tiebreakers are win/loss/draw, then total VP, then strength of schedule.
 - Prizes: podium, Best Sports (player vote), Best Painted (judged), Wooden Spoon.
-- **Decide:** our scoring table. It should match what OWR imports cleanly.
+- **Decide:** our scoring table.
 
 ## 8. Sportsmanship and timekeeping
 

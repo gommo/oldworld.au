@@ -25,7 +25,7 @@ Right now we're an informal group. That works until money or risk turns up. A le
 ## Checklist
 
 - [ ] Agree name and purposes
-- [ ] Adapt the state model rules (see [`../governance/constitution.md`](../governance/constitution.md))
+- [ ] Adapt the state model rules (see the [constitution](../governance/constitution.md))
 - [ ] Hold an inaugural meeting to adopt the rules and elect the committee
 - [ ] Lodge the incorporation application (state regulator)
 - [ ] Apply for an ABN
@@ -37,7 +37,7 @@ Right now we're an informal group. That works until money or risk turns up. A le
 
 ## Sponsorship
 
-TODO: sponsor tiers, what sponsors get (Masters naming, prize support, WTC kit), and the conflict-of-interest rules for committee members with commercial interests (stores, terrain makers, OWR itself).
+TODO: sponsor tiers, what sponsors get (Masters naming, prize support, WTC kit), and the conflict-of-interest rules for committee members with commercial interests (stores, terrain makers, Old World Rankings itself).
 
 ## Grants
 

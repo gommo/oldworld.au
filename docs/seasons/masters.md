@@ -11,7 +11,7 @@ The showcase of Australian Old World: competitive, fair, and somewhere every pla
 - The **top 20** in the season ranking are invited (see [season format](season-format.md)).
 - **Format:** 5 rounds at 2000 points, singles.
 - **Declines and reserves:** TODO. Document what we actually did in Seasons 1 and 2.
-- **Battle March:** there's no separate Battle March Masters yet, and Battle March results currently feed the standard ranking.
+- **Battle March:** there's no separate Battle March Masters yet.
 
 ## History
 
@@ -21,10 +21,6 @@ The showcase of Australian Old World: competitive, fair, and somewhere every pla
 | 2 | Masters 2026 Season | 21 Nov 2026 | 18 | 1. Jamie Payne (The Jade Fleet), 2. Chris Penwarden (Tomb Kings of Khemri), 3. Akhter Khan (Tomb Kings of Khemri) |
 
 TODO: venue, TO and host city for each.
-
-## Data quirk to fix
-
-The 2025 Masters was set as **unranked**. The 2026 Masters is set as **ranked** and linked to **Season 3**, so its results will count towards next year's Masters qualification. Decide which approach is intended (see [open questions](../open-questions.md#masters-counting-towards-the-next-season)).
 
 ## Proposed for Season 3 onwards
 

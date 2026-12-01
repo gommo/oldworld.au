@@ -23,7 +23,7 @@ TODO:
 
 - Fundraising and sponsors (this is a major reason to incorporate)
 - Team kit
-- Practice events, plus pairings and matchup tooling (could OWR help here?)
+- Practice events, plus pairings and matchup tooling (could Old World Rankings help here?)
 
 ## History
 

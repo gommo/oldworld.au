@@ -16,7 +16,7 @@ Life, work and family come first, and the hobby second. If it stops being fun, s
 
 ## Where we're starting from
 
-There has been an Australian committee since early 2025, set up when Australia first sent a rep to the WTC. It has been run informally by a few people. We're now setting it up properly, and every role is open again, including Chair, from the kickoff call in December 2026.
+There has been an Australian committee since early 2025, set up when Australia first sent a rep to the WTC. It has been run informally by a few people. We're now setting it up properly, and every role is open again from the kickoff call in December 2026.
 
 ## Roles (interim, until incorporation)
 
@@ -52,7 +52,7 @@ There are hundreds of Old World players in Australia. Most don't have time for a
 ## How decisions are made
 
 - **Delegation:** stream members can lead projects and make day-to-day calls. New ideas get a green light from the Chair before going public.
-- **Significant decisions** go to the committee and get logged in [`decisions-log.md`](decisions-log.md) with reasons. A decision is significant if it would change how players, TOs or the committee behave. For example:
+- **Significant decisions** go to the committee and get logged in the [decisions log](decisions-log.md) with reasons. A decision is significant if it would change how players, TOs or the committee behave. For example:
   - changes to ranking rules or eligibility
   - Masters format, qualification or venue
   - National Team selection policy

@@ -1,6 +1,6 @@
 # Constitution (DRAFT SKELETON)
 
-> Not agreed. This is the shape of the document, not its content. The final text should be adapted from the **model rules** of whichever state we incorporate in (see [`../entity/incorporation.md`](../entity/incorporation.md)). If we start from the model rules and change as little as possible, registration is quicker and we're less likely to get something legally wrong.
+> Not agreed. This is the shape of the document, not its content. The final text should be adapted from the **model rules** of whichever state we incorporate in (see [incorporation](../entity/incorporation.md)). If we start from the model rules and change as little as possible, registration is quicker and we're less likely to get something legally wrong.
 
 ## 1. Name
 
@@ -46,7 +46,7 @@ TODO: take this from the model rules, and link it to a separate code of conduct 
 - Composition, DRAFT: President (Chair), Vice-President, Secretary, Treasurer, plus up to N ordinary members. Optional state representatives.
 - Elected at the AGM for TODO-year terms.
 - Casual vacancies, quorum, meeting frequency and conflicts of interest: TODO
-- Link to [`committee-charter.md`](committee-charter.md) for how the committee works day to day.
+- See the [committee charter](committee-charter.md) for how the committee works day to day.
 
 ## 9. Finance
 
