@@ -30,7 +30,9 @@ It takes about 5 minutes. Only your name and email are required.
 
 ## Section 2: The kickoff call
 
-*Section text:* The call will be online, and we'll screen record it too. We expect it to start around 8:30pm AEDT (8pm Adelaide, 7:30pm Brisbane, 5:30pm Perth).
+*Section text:* The call is for people who want to help set this up and run it. If you mainly want to have your say, this survey is the place for that, and we'll raise what you tell us on the call.
+
+The call will be online, and we'll screen record it too. We expect it to start around 8:30pm AEDT (8pm Adelaide, 7:30pm Brisbane, 5:30pm Perth).
 
 8. Which evenings can you make? (tick all that apply): Fri 11 Dec / Sun 13 Dec / Wed 16 Dec / Thu 17 Dec / Wed 13 Jan / Sun 17 Jan / Thu 21 Jan / None of these, send me the recording
 9. Suggest another time (date and time picker). *Help text:* Optional. Pick a date and start time in your local time.
