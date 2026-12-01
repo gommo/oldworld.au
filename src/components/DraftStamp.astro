@@ -1,26 +1,21 @@
 ---
-// Rubber-stamp "DRAFT" watermark over every page while nothing is adopted yet.
+// Faint "DRAFT" watermark tiled down every page while nothing is adopted yet.
+// It scrolls with the page and sits lightly over the content without blocking clicks.
 // Turn off with SITE_IS_DRAFT in src/lib/site.ts.
+const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='560' height='420'><g transform='rotate(-18 280 210)'><rect x='110' y='140' width='340' height='130' rx='14' fill='none' stroke='rgb(200,28,28)' stroke-width='9'/><text x='280' y='240' text-anchor='middle' font-family='Barlow Condensed, Arial Narrow, sans-serif' font-weight='800' font-size='104' letter-spacing='10' fill='rgb(200,28,28)'>DRAFT</text></g></svg>`;
+const bg = `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
 ---
 
-<div aria-hidden="true" class="pointer-events-none fixed inset-0 z-50 grid place-items-center overflow-hidden select-none print:hidden">
-  <div class="draft-stamp">Draft</div>
-</div>
+<div
+  aria-hidden="true"
+  class="draft-watermark pointer-events-none absolute inset-0 z-50 select-none print:hidden"
+  style={`background-image: ${bg}`}
+></div>
 
 <style>
-  .draft-stamp {
-    font-family: var(--font-display);
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: .12em;
-    font-size: clamp(64px, 15vw, 230px);
-    line-height: 1;
-    padding: .06em .28em .02em .4em;
-    color: rgb(200 28 28 / .3);
-    border: clamp(6px, 1.4vw, 16px) solid rgb(200 28 28 / .3);
-    border-radius: .12em;
-    transform: rotate(-18deg);
-    /* worn ink edges, like a real stamp */
-    mask-image: repeating-linear-gradient(72deg, #000 0 14px, rgb(0 0 0 / .78) 14px 17px, #000 17px 31px);
+  .draft-watermark {
+    background-repeat: repeat;
+    background-position: center 120px;
+    opacity: .07;
   }
 </style>

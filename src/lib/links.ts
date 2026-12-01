@@ -12,3 +12,6 @@ export const COMMUNITY_LINKS = [
   { label: '2+ Podcast', note: 'YouTube', href: 'https://www.youtube.com/@2pluspodcast' },
   { label: 'Old World Behemoths', note: 'YouTube', href: 'https://www.youtube.com/@OldWorldBehemoths' },
 ] as const;
+
+// Kickoff survey (Google Form). Empty until the form is published; /vote shows "opening soon" while it's empty.
+export const KICKOFF_SURVEY = '';

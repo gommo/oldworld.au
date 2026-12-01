@@ -27,6 +27,9 @@ TODO:
 
 ## History
 
-| Year | Location | Captain | Result |
-|------|----------|---------|--------|
-| | | | |
+| Year | Event | Captain | Result |
+|------|-------|---------|--------|
+| 2025 | WTC Open Online (Warhall, Apr to Jun) | Jamie Payne | TODO. No in-person team at the Clash of Nations |
+| 2026 | WTC Clash of Nations (Spain, Sep) | Jamie Payne | 9th of 20. 5 of 8 players were overseas players filling spots |
+
+Open question: whether the rankings or Masters should feed into selection. See [open questions](../open-questions.md#linking-team-selection-to-the-rankings-and-masters).

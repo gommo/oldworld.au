@@ -14,23 +14,40 @@ Life, work and family come first, and the hobby second. If it stops being fun, s
 - **Competition:** good events, fair rankings and an epic Masters.
 - **Transparency:** decisions published with reasons, roles elected, data available.
 
+## Where we're starting from
+
+There has been an Australian committee since early 2025, set up when Australia first sent a rep to the WTC. It has been run informally by a few people. We're now setting it up properly, and every role is open again, including Chair, from the kickoff call in December 2026.
+
 ## Roles (interim, until incorporation)
 
-| Role | Holder | Notes |
-|------|--------|-------|
-| Chair | TBC | Runs meetings and holds final accountability |
-| Vice-Chair | TBC | |
-| Secretary | TBC | Minutes, decisions log, member register |
-| Treasurer | TBC | Only needed once there's money |
-| State reps | TBC | One per state or territory where there's an active scene? |
+All roles are open. Put your hand up through the kickoff survey or on the Discord.
+
+| Role | What it involves |
+|------|------------------|
+| Chair | Runs the committee and its meetings, and holds final accountability |
+| Vice-Chair | Backs up the Chair |
+| Secretary | Minutes, the decisions log and the member list |
+| Treasurer | Looks after the money once there is some |
+| Funding and sponsorship | Sponsors, grants, prize support and WTC team fundraising |
+| Community and promotion | Socials, results posts, welcoming new players and reaching regional areas |
+| Rankings and rules | Season rules and scoring |
+| Masters and events | Picking hosts, running the Masters invitational and Open, working with TOs |
+| National team manager | WTC travel, practice games and team kit, alongside the captain |
+| State or territory reps | One per state or territory with an active scene, speaking for the local players |
+
+## Skills pool
+
+There are hundreds of Old World players in Australia. Most don't have time for a committee role, but many have day-job skills we can call on now and then: accounting, legal, grant writing, sponsorship and marketing, design, web, photography and video, streaming, running events and insurance. Being in the skills pool means we might ask for an hour of help on something specific. It doesn't mean meetings.
 
 ## Streams
 
-**A. Community engagement:** socials, Discord, celebrating results, player help, sponsors.
+**A. Community engagement:** socials, Discord, celebrating results, player help, regional outreach.
 
-**B. Tournament development:** season rules, ranking review, Masters rules pack, host bidding, liaison with TOs.
+**B. Tournament development:** season rules, ranking review, Masters rules pack (invitational and Open), host bidding, liaison with TOs.
 
 **C. National team:** WTC selection, captaincy, fundraising, logistics. *(This stream is new compared with the UK.)*
+
+**D. Funding:** sponsors, grants, prize support and fundraising, for the Masters and the National Team.
 
 ## How decisions are made
 
@@ -46,7 +63,7 @@ Life, work and family come first, and the hobby second. If it stops being fun, s
 
 ## Working together
 
-- Discord is the hub. Check in a couple of times a week.
+- One agreed channel is the hub (Discord, WhatsApp or similar, TBC at the kickoff). Check in a couple of times a week.
 - A regular online call, monthly-ish, plus ad hoc calls.
 - Help in any stream, not just your own.
 
@@ -55,7 +72,7 @@ Life, work and family come first, and the hobby second. If it stops being fun, s
 | When | What | Stream |
 |------|------|--------|
 | Late Nov 2026 | Season 2 Masters | All |
-| Early Dec 2026 | Kickoff call | All |
+| Early Dec 2026 | Kickoff survey, then the kickoff call. All roles open | All |
 | TODO | Season 3 rules published | B |
 | TODO | Masters 2027 host bidding opens | B |
 | TODO | WTC team selection | C |
