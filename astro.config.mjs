@@ -6,7 +6,7 @@ import { unified } from '@astrojs/markdown-remark';
 import remarkDocs from './src/lib/remark-docs.mjs';
 
 export default defineConfig({
-  site: 'https://oldworld.au',
+  site: 'https://www.oldworld.au',
   trailingSlash: 'always',
   integrations: [sitemap()],
   markdown: {
