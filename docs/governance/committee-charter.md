@@ -45,7 +45,7 @@ There are hundreds of Old World players in Australia. Most don't have time for a
 
 **B. Tournament development:** season rules, ranking review, Masters rules pack (invitational and Open), host bidding, liaison with TOs.
 
-**C. National team:** WTC selection, captaincy, fundraising, logistics. *(This stream is new compared with the UK.)*
+**C. National team:** backing the WTC team and its captain: fundraising, logistics and practice events. The captain picks the team. *(This stream is new compared with the UK.)*
 
 **D. Funding:** sponsors, grants, prize support and fundraising, for the Masters and the National Team.
 
@@ -55,7 +55,6 @@ There are hundreds of Old World players in Australia. Most don't have time for a
 - **Significant decisions** go to the committee and get logged in the [decisions log](decisions-log.md) with reasons. A decision is significant if it would change how players, TOs or the committee behave. For example:
   - changes to ranking rules or eligibility
   - Masters format, qualification or venue
-  - National Team selection policy
   - spending money
 - **Call-in:** any committee member can trigger a 48-hour call-in on a significant decision, and the Chair then has to justify it publicly. TODO: do we want this?
 - **Data over noise:** use survey results and tournament data, not whoever posts the most.

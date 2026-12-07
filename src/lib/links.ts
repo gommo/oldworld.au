@@ -2,6 +2,7 @@
 export const OWR_APP_URL = 'https://oldworldrankings.com';
 export const OWR_AU_RANKINGS = `${OWR_APP_URL}/au/rankings`;
 export const AU_DISCORD = 'https://discord.gg/uJ8CvHd9fz';
+export const AU_DISCORD_SERVER_ID = '1198884832743280671';
 export const AU_FACEBOOK = 'https://www.facebook.com/groups/warhammertheoldworldaus';
 
 export const COMMUNITY_LINKS = [

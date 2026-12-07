@@ -1,6 +1,6 @@
 ---
 import { GALLERY } from '../../data/gallery';
-import { AU_DISCORD, OWR_AU_RANKINGS } from '../../lib/links';
+import { AU_DISCORD, AU_DISCORD_SERVER_ID, OWR_AU_RANKINGS } from '../../lib/links';
 import { SITE_IS_DRAFT } from '../../lib/site';
 
 const photo = GALLERY.dwarfs;
@@ -23,8 +23,12 @@ const photo = GALLERY.dwarfs;
       <a href={OWR_AU_RANKINGS} target="_blank" rel="noopener noreferrer" class="rounded-[3px] border-2 border-au-gold bg-au-gold px-5 py-3.5 font-semibold text-au-ink focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-au-gold">
         See the AU rankings
       </a>
-      <a href={AU_DISCORD} target="_blank" rel="noopener noreferrer" class="rounded-[3px] border-2 border-white px-5 py-3.5 font-semibold focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-au-gold">
+      <a href={AU_DISCORD} target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 rounded-[3px] border-2 border-white px-5 py-3.5 font-semibold focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-au-gold">
         Join the Discord
+        <span data-discord-online hidden class="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-2.5 py-0.5 text-sm">
+          <span class="inline-block size-2 rounded-full bg-au-gold"></span>
+          <span><span data-discord-count></span> online</span>
+        </span>
       </a>
     </div>
   </div>
@@ -41,3 +45,14 @@ const photo = GALLERY.dwarfs;
     {photo.faction_name} by {photo.painter}
   </a>
 </section>
+
+<script is:inline define:vars={{ serverId: AU_DISCORD_SERVER_ID }}>
+  fetch(`https://discord.com/api/guilds/${serverId}/widget.json`)
+    .then((r) => (r.ok ? r.json() : null))
+    .then((d) => {
+      if (!d || !d.presence_count) return;
+      document.querySelectorAll('[data-discord-count]').forEach((el) => (el.textContent = d.presence_count));
+      document.querySelectorAll('[data-discord-online]').forEach((el) => (el.hidden = false));
+    })
+    .catch(() => {});
+</script>
