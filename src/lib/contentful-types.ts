@@ -1,12 +1,11 @@
 import type { EntryFieldTypes } from 'contentful';
 
 /**
- * Planned Contentful content types. Nothing reads these yet: the site builds from
- * docs/ markdown. They mirror what the pages already use, so moving content into
- * Contentful means swapping a loader, not rewriting pages.
+ * Planned Contentful content types. Nothing reads these yet: the site's pages are
+ * hand-built Astro pages under src/pages/.
  */
 
-/** A policy or info page (today: one file in docs/). */
+/** A policy or info page. */
 export interface PageSkeleton {
   contentTypeId: 'page';
   fields: {

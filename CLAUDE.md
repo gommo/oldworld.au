@@ -13,12 +13,12 @@ Governance and organisation docs for Australian Warhammer: The Old World: ranked
 
 ## Website (oldworld.au)
 
-Astro static site, built the same way as `owr-website` but on current versions. Content is the repo's own `docs/` markdown.
+Astro static site, built the same way as `owr-website` but on current versions.
 
 - **Stack:** Astro 7, Tailwind CSS 4 via `@tailwindcss/vite` (theme in `src/styles/global.css` `@theme`, no tailwind.config), `@astrojs/sitemap`. Node 26 LTS (`.node-version`), pnpm 12 (`packageManager`). Keep these current: check `pnpm outdated` and the latest Node LTS, don't copy versions from other repos.
 - **Commands:** `pnpm dev` (localhost:5095), `pnpm build` (runs the dash check first), `pnpm preview` (background daemon in Astro 7; `pnpm astro preview stop`).
-- **Content:** `src/content.config.ts` loads every `docs/**/*.md` as the `docs` collection, served at `/docs/<path>/`. `src/lib/remark-docs.mjs` lifts each doc's `# Title` into frontmatter and rewrites relative `.md` links to site URLs. Write docs with normal relative links; they work on GitHub and on the site.
-- **Contentful-ready:** `src/lib/contentful.ts` (null-safe client, same pattern as owr-website) and `src/lib/contentful-types.ts` (planned `page` and `galleryFeature` types). Moving content to Contentful means swapping the collection loader; pages only read title, summary and body.
+- **Content:** the markdown in `docs/` is for planning and is NOT rendered on the site. Every site page is a hand-built Astro page in `src/pages/` with a short, clean URL (`/committee/`, `/masters/`, `/national-team/`, `/vote/`). Never add a route that serves `docs/` files, and never use URLs that mirror the repo's folders. When a doc is ready for players, write a proper page for it.
+- **Contentful-ready:** `src/lib/contentful.ts` (null-safe client, same pattern as owr-website) and `src/lib/contentful-types.ts` (planned `page` and `galleryFeature` types).
 - **Images:** `public/images/` (`brand/`, `gallery/`). Featured army photos are listed in `src/data/gallery.ts`, shaped like OWR's `/api/v1/landing/galleries` response.
 - **Links:** external links and OWR URLs live in `src/lib/links.ts`. Internal links always end in `/`. OWR app links (`oldworldrankings.com`, no www) have no trailing slash. External links get `target="_blank" rel="noopener noreferrer"`.
 - **DRAFT stamp:** `SITE_IS_DRAFT` in `src/lib/site.ts` puts a DRAFT watermark on every page, sets `noindex`, and makes `robots.txt` (`src/pages/robots.txt.ts`) disallow all crawlers. Set it to `false` at launch.

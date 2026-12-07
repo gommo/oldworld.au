@@ -1,7 +1,7 @@
 import { createClient, type ContentfulClientApi } from 'contentful';
 
 // Same pattern as owr-website: build-time only, and `null` when unconfigured so
-// the site builds entirely from docs/ markdown until Contentful is switched on.
+// the site builds from its own Astro pages until Contentful is switched on.
 const space = import.meta.env.CONTENTFUL_SPACE_ID;
 const deliveryToken = import.meta.env.CONTENTFUL_DELIVERY_TOKEN;
 const previewToken = import.meta.env.CONTENTFUL_PREVIEW_TOKEN;

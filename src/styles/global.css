@@ -34,7 +34,7 @@ body {
   color: var(--color-au-ink);
 }
 
-/* Rendered docs/ markdown. Kept here rather than a typography plugin so it matches the site exactly. */
+/* Long-form rich text (for Contentful pages later). Kept here rather than a typography plugin so it matches the site exactly. */
 .doc-body {
   font-size: 1.0625rem;
   line-height: 1.65;
