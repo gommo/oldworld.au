@@ -5,7 +5,7 @@
 | **When** | TBC once the survey closes on Fri 11 Dec. Most popular so far: Sun 17 Jan, then Sun 13 Dec |
 | **Where** | Online (Discord voice or Google Meet, TBC) |
 | **Chair** | Colin Goudie |
-| **Length** | 90 minutes |
+| **Length** | 75 minutes |
 | **Pre-read** | This repo's README, the committee charter draft, and the open questions |
 
 ## Goal of this call
@@ -22,11 +22,10 @@ Survey snapshot (27 responses, 7 Dec 2026, so far): strongest support for the Ma
 2. **What the survey said** (10 min)
    Headline results and the common themes from the free text: separating Battle March, how event size and length should count, a standard comp pack and FAQ, and more transparency in how decisions are made.
 
-3. **The interim committee** (25 min)
-   - DRAFT proposal: an interim committee for about six months, until we incorporate and hold a first proper vote.
-   - Go through each role, who has put their hand up, and confirm someone in it. Where more than one person wants a role, agree how we pick (TODO: a show of hands on the call, or a short vote afterwards).
-   - Roles: Chair, Vice-chair, Secretary, Treasurer, Rankings and rules, Masters and events, Community and promotion, Funding and sponsorship, National team manager, state and territory reps.
-   - How the committee makes and publishes decisions.
+3. **The committee** (10 min)
+   - Applications close and contested roles are voted on before the call (see [committee applications](committee-applications.md)). The call announces the result, it doesn't run the election.
+   - Confirm the portfolio leads and state reps, and fill any gaps.
+   - How the committee makes and publishes decisions, checked against [our goals](../../docs/governance/committee-charter.md#our-goals).
 
 4. **Where we talk** (5 min)
    Confirm the platform from the vote (Discord is leading) and who sets it up.

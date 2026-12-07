@@ -20,7 +20,21 @@ Right now we're an informal group. That works until money or risk turns up. A le
 | ...plus registration as a Registrable Australian Body (ASIC) | If we operate nationally | Lets a state association trade formally in other states. Check whether we actually need it |
 | Company limited by guarantee | Probably overkill | National by default, but carries more cost, ASIC reporting and director duties |
 
-**Leaning:** an incorporated association in whichever state the Secretary or public officer lives in. TODO: confirm with someone who has done it (a sports club or gaming club committee member).
+**Leaning:** an incorporated association in whichever state the Secretary (public officer) lives in. A company limited by guarantee is built for organisations with staff and big budgets, and brings director duties and yearly ASIC fees we don't need.
+
+### What an association has to have
+
+The details differ by state, but the basics are:
+
+| Requirement | What it means for us |
+|-------------|----------------------|
+| A committee of at least 3 adults | In practice a President, Secretary and Treasurer. Our [charter](../governance/committee-charter.md) proposes five |
+| A Secretary (the "public officer" in NSW) who lives in the state we register in | This decides the state |
+| A rulebook (constitution) | Start from the state's model rules and change only what we need: terms, roles, online voting |
+| An AGM each year, a short annual return and basic accounts | Easy at our size |
+| Fees | Low hundreds of dollars at most to register, and less each year. TODO: check the current fee for the chosen state |
+
+**Other states:** an association registered in one state can still run a national community. Registering with ASIC as a Registrable Australian Body is only needed if the association itself starts trading in other states, for example running paid events there. TOs running their own events doesn't count. Skip it until we know we need it.
 
 ## Checklist
 

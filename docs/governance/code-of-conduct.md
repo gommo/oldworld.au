@@ -48,4 +48,4 @@ And have fun.
 - At the start of each event the organiser names at least two non-playing people you can report to.
 - You can report during the event or afterwards.
 - Reports are kept confidential and anonymous unless you choose otherwise.
-- **Decide:** an online reporting channel for issues in our online spaces.
+- Issues in our online spaces, or with how a report was handled, go through [feedback and complaints](committee-charter.md#feedback-and-complaints-draft).

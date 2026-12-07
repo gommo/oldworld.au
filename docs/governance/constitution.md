@@ -8,12 +8,17 @@ TODO: the working name is "Old World Australia"? It needs to be available in the
 
 ## 2. Purposes
 
-DRAFT:
+DRAFT. The association's purposes are to:
 
-- Promote and grow Warhammer: The Old World in Australia, for casual and competitive players alike.
-- Run a fair and transparent national ranking season and an annual Masters event.
-- Select, support and fund Australian teams at international events (such as the WTC).
-- Support tournament organisers and clubs across all states and territories, including regional areas.
+- promote and grow Warhammer: The Old World in Australia, for new, casual and competitive players
+- bring players together through events, clubs and community activities across all states and territories, including regional areas
+- encourage painting, modelling and the wider hobby
+- run a fair and transparent national ranking season and an annual Masters
+- support Australian teams at international events, such as the WTC
+- support tournament organisers, clubs and stores that run games and events
+- do anything else that helps achieve these purposes
+
+The plain-language version, in priority order, is the "Our goals" section of the [committee charter](committee-charter.md).
 
 ## 3. Powers
 
@@ -43,8 +48,9 @@ TODO: take this from the model rules, and link it to a separate code of conduct 
 
 ## 8. Committee
 
-- Composition, DRAFT: President (Chair), Vice-President, Secretary, Treasurer, plus up to N ordinary members. Optional state representatives.
-- Elected at the AGM for TODO-year terms.
+- Composition, DRAFT: President (Chair), Vice-President, Secretary, Treasurer, and one ordinary member. Five in total.
+- Two-year terms, staggered: the President and Treasurer are elected in odd years, the Vice-President, Secretary and ordinary member in even years. At the first AGM after incorporation, the Vice-President, Secretary and ordinary member stand again so the stagger starts.
+- The committee can appoint portfolio leads and state and territory representatives for one-year terms. They aren't committee members and don't vote at committee meetings.
 - Casual vacancies, quorum, meeting frequency and conflicts of interest: TODO
 - See the [committee charter](committee-charter.md) for how the committee works day to day.
 
