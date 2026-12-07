@@ -49,14 +49,14 @@ There are two streams, so it's easy to see where to help. Inside each stream, na
 |-----------|----------------|
 | Community and promotion | Socials, Discord, results posts, welcoming new players and regional outreach |
 | Funding and sponsorship | Sponsors, grants, prize support, and fundraising for the Masters and the WTC team |
-| WTC support | Works for the captain on travel, kit and practice games. The captain picks the team. TODO: may merge into Funding and sponsorship |
 
-**B. Tournament development:** the competitive side. A ranking system and a Masters that players trust.
+**B. Tournament development:** the competitive side. A ranking system and a Masters that players trust, and backing the national team.
 
 | Portfolio | What it covers |
 |-----------|----------------|
 | Rankings and rules | Season rules, scoring, minimum event size, the comp pack and FAQ. Can be a small group |
 | Masters and events | Host bids, the invitational and the Open, working with TOs |
+| WTC support | Works for the captain on travel, kit and practice games. The captain picks the team |
 
 **Outside the streams:**
 
@@ -132,5 +132,5 @@ The Feedback and complaints lead shouldn't also be the Chair, so there's always 
 | Jan 2027 | Applications close, vote on contested roles, then the kickoff call | All |
 | TODO | Season 3 rules published | B |
 | TODO | Masters 2027 host bidding opens | B |
-| TODO | WTC team announced by the captain | A |
+| TODO | WTC team announced by the captain | B |
 | TODO | Season 3 ends, Masters 2027 | All |

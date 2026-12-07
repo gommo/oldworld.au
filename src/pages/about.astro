@@ -1,0 +1,83 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+// Website copy of the goals. The planning version is in docs/governance/committee-charter.md.
+const goals = [
+  {
+    title: 'Grow the game',
+    text: 'More people playing Old World in Australia, in every state and in regional towns, not just the capital cities. New players should find it easy to get a first game and feel welcome at their first event.',
+  },
+  {
+    title: 'Bring people together',
+    text: "The best part of this hobby is the people you meet. We favour events and traditions that get players travelling, meeting new opponents and making friends across states, like the Masters weekend and the State of Origin round.",
+  },
+  {
+    title: 'Celebrate the whole hobby',
+    text: 'Painting, converting, storytelling and casual play matter as much as winning. We back hobby days, painting competitions and narrative events, not just tournaments.',
+  },
+  {
+    title: 'Run fair competition',
+    text: 'A ranked season and a Masters that players trust: clear rules, published well before they apply, and changes explained.',
+  },
+  {
+    title: 'Back Australia on the world stage',
+    text: 'Support the WTC team and its captain with fundraising, practice games and kit.',
+  },
+  {
+    title: 'Do it in the open',
+    text: 'Roles are elected, decisions are published with reasons, and the data behind them is available.',
+  },
+];
+---
+
+<Layout title="About" description="Why Old World Australia exists: grow the game, bring people together, and run fair competition in the open.">
+  <section class="bg-au-green-deep text-white">
+    <div class="mx-auto grid max-w-6xl gap-4 px-4 pt-14 pb-10 sm:pt-20">
+      <p class="text-[13px] font-semibold uppercase tracking-[.16em] text-au-gold">Draft: not yet agreed</p>
+      <h1 class="font-display text-[clamp(40px,7vw,72px)] font-extrabold uppercase leading-[.95]">What we're for</h1>
+      <p class="max-w-[62ch] text-lg">
+        Old World Australia is run by players, for players. We look after the ranked season, the Masters and support for the national team, and we try to make the Australian scene a good place to play.
+      </p>
+    </div>
+  </section>
+
+  <div class="mx-auto grid max-w-6xl gap-14 px-4 py-12">
+    <section>
+      <h2 class="font-display text-3xl font-extrabold uppercase">Our goals</h2>
+      <p class="mt-2 max-w-[70ch]">In priority order. Every decision we make should be guided by them.</p>
+      <ol class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {goals.map((g, i) => (
+          <li class="flex gap-4 border-t-4 border-au-green bg-white px-5 py-4 shadow-sm">
+            <span class="font-display text-4xl font-extrabold leading-none text-au-gold">{i + 1}</span>
+            <div>
+              <h3 class="font-display text-xl font-extrabold uppercase">{g.title}</h3>
+              <p class="mt-1.5">{g.text}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="bg-au-green px-6 py-8 text-white sm:px-10">
+      <p class="text-[13px] font-semibold uppercase tracking-[.16em] text-au-gold">The test for any decision</p>
+      <p class="mt-2 max-w-[50ch] font-display text-[clamp(26px,4vw,40px)] font-extrabold uppercase leading-tight">Does it help more people play, and help them meet each other?</p>
+      <p class="mt-4 max-w-[62ch]">If a change makes competition a little tidier but puts people off coming, it's the wrong change.</p>
+    </section>
+
+    <section class="grid gap-5 md:grid-cols-2">
+      <div class="border-l-4 border-au-gold bg-white px-5 py-4">
+        <h2 class="font-display text-2xl font-extrabold uppercase">Where we're starting from</h2>
+        <p class="mt-2">There has been an Australian committee since early 2025, set up when Australia first sent a rep to the WTC. A few people have run it informally. We're now setting it up properly, and every role is open again from the kickoff call in December 2026.</p>
+      </div>
+      <div class="border-l-4 border-au-gold bg-white px-5 py-4">
+        <h2 class="font-display text-2xl font-extrabold uppercase">The hobby comes second</h2>
+        <p class="mt-2">Life, work and family come first. Everyone here is a volunteer, and if it stops being fun, step back and nobody will mind.</p>
+      </div>
+    </section>
+
+    <section class="flex flex-wrap justify-center gap-x-8 gap-y-3 text-center">
+      <a href="/committee/" class="font-semibold text-au-green-deep underline">How the committee works</a>
+      <a href="/vote/" class="font-semibold text-au-green-deep underline">Have your say</a>
+    </section>
+  </div>
+</Layout>

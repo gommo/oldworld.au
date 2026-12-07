@@ -19,7 +19,7 @@ Applications for committee roles, portfolio leads and state reps open before the
 2. Email
 3. State or territory
 4. OWR handle
-5. Which roles are you applying for? Committee: Chair, Vice-Chair, Secretary, Treasurer, general member. Portfolios: Community and promotion, Funding and sponsorship, WTC support (Community stream); Rankings and rules, Masters and events (Tournament development stream); Feedback and complaints. State or territory rep.
+5. Which roles are you applying for? Committee: Chair, Vice-Chair, Secretary, Treasurer, general member. Portfolios: Community and promotion, Funding and sponsorship (Community stream); Rankings and rules, Masters and events, WTC support (Tournament development stream); Feedback and complaints. State or territory rep.
 6. Why you, in about 100 words. This is published with your name.
 7. How much time can you give? A few hours a month / a few hours a week
 8. Any conflicts of interest? For example you run a store, run events, or work on a tool the community uses. Having one doesn't rule you out, we just publish it.
