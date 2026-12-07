@@ -1,6 +1,6 @@
 # Kickoff Call: Pre-call Survey (DRAFT)
 
-The Google Form sent to the contacts list before the kickoff call. Built in the Tributech Google account, styled like oldworld.au (green `#00843d`, gold `#ffc72c`, logo banner), with responses going to a linked sheet. Closes Wed 9 Dec so the date can be confirmed on Thu 10 Dec.
+The Google Form sent to the contacts list before the kickoff call. Built in the Tributech Google account, styled like oldworld.au (green `#00843d`, gold `#ffc72c`, logo banner), with responses going to a linked sheet. Closes Fri 11 Dec so the date can be confirmed on Sat 12 Dec.
 
 Linked from oldworld.au/vote. Below is the exact wording. `*` means required.
 
@@ -111,4 +111,4 @@ If you don't have time for a role, plenty of you have day-job skills we could us
 
 ## Confirmation message
 
-Thanks! We'll email the date once the votes are in, by Thu 10 Dec. We'll set up Discord or WhatsApp, whichever wins the vote, after the call.
+Thanks! We'll email the date once the votes are in, by Sat 12 Dec. We'll set up Discord or WhatsApp, whichever wins the vote, after the call.

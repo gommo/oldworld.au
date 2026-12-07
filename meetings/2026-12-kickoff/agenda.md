@@ -30,9 +30,10 @@
 
 7. **Season 3** (10 min)
    - Minimum event size and regional access (raised by WA players). So far this season, no WA event has reached 10 players. Options: lower it everywhere, or set a different minimum per state
-   - Separate Masters for standard and Battle March
+   - Separate Masters for standard and Battle March, or one ranking counting your best 4 results where the 4th is your best Battle March result
    - Scoring: anything to change in how ranking points are calculated
    - An agreed comp pack for the year that TOs can choose to use
+   - Interstate rivalry: a yearly NSW v QLD State of Origin trophy, starting at Castle Assault
    - Anything else from the floor
 
 8. **The next Masters** (10 min)

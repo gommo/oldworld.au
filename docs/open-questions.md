@@ -17,7 +17,15 @@ Issues and proposals raised by the community, waiting on a decision. Once one is
 - **Issue:** Battle March events (500 to 750 points, often 3 to 4 rounds) count towards the same ranking as standard 2,000-point events.
 - **Proposal:** separate standard and Battle March rankings, each with its own Masters.
 - **Still to decide:** the invites and qualification rules for each, and whether a player can qualify for both.
+- **Alternative (7 Dec 2026):** keep one ranking, but count your best 4 results instead of best 3, where the 4th slot can only be filled by your best Battle March result. Battle March still counts, but it can't push out a standard result, and players who skip Battle March aren't locked out of the top 20.
 - **Status:** on the kickoff agenda.
+
+## State of Origin trophy
+
+- **Raised:** 7 Dec 2026
+- **Idea:** a yearly NSW v QLD trophy. At Castle Assault, round 1 would pair 8 NSW players against 8 QLD players, and the state with more wins takes the trophy for the year.
+- **To work out:** how each state picks its 8, what happens if one side can't fill its spots, and whether other states could run their own (VIC v SA, WA v the rest, and so on).
+- **Status:** an event idea for Castle Assault. Worth raising on the call as a way to grow interstate rivalry.
 
 ## Communication channels
 
