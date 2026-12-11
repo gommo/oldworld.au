@@ -19,29 +19,33 @@ Life, work and family come first, and the hobby second. If it stops being fun, s
 
 ## Where we're starting from
 
-There has been an Australian committee since early 2025, set up when Australia first sent a rep to the WTC. It has been run informally by a few people. We're now setting it up properly, and every role is open again from the kickoff call in December 2026.
+There has been an Australian committee since early 2025, set up when Australia first sent a rep to the WTC. It has been run informally by a few people. We're now setting it up properly, and anyone can apply for any role, including the ones already filled.
 
 ## Roles (DRAFT)
 
-All roles are open. Applications open before the kickoff call (see [committee applications](../../meetings/2026-12-kickoff/committee-applications.md)).
+Anyone can apply. Applications close before the kickoff call (see [committee applications](../../meetings/2026-12-kickoff/committee-applications.md)).
 
 There are three kinds of role, so the committee stays small enough to make decisions and people with less time can still own something.
 
 ### The committee (elected)
 
-Five people. Once we incorporate, these are the people legally responsible for the association.
+Five elected now: the Chair, Vice-Chair, a lead for each stream and a general member, an odd number so votes don't tie. Each stream has its lead on the committee, so the streams always have a voice where decisions are made. Once we incorporate, these are the people legally responsible for the association.
+
+When we incorporate we'll need the officers the state's model rules require, probably a Secretary and Treasurer. Those might be taken on by people already on the committee, or added as new roles (making seven). We'll decide then. Until then the committee shares those jobs.
 
 | Role | What it involves | Time |
 |------|------------------|------|
 | Chair | Runs the meetings and keeps things moving, is the public face, and has the final say when the committee is split | A few hours a week at busy times |
-| Vice-Chair | Covers for the Chair, and usually also owns one big project (for example the Masters) | A few hours a month |
+| Vice-Chair | Covers for the Chair, and picks up anything that needs an owner between the streams | A few hours a month |
+| Community stream lead | Leads Stream A and its portfolio leads, and speaks for the stream on the committee | A few hours a month |
+| Tournament development stream lead | Leads Stream B and its portfolio leads, and speaks for the stream on the committee | A few hours a month, more before a season or Masters |
+| General member | Brings an extra voice to the table and picks up whatever needs doing, often a state or regional view | A few hours a month |
 | Secretary | Minutes, the decisions log, the member list, and the yearly paperwork for the state regulator. Usually also the public officer | A few hours a month, more around the AGM |
 | Treasurer | The bank account (two people approve every payment), the yearly accounts, and sponsor money coming in | An hour a month until there's money, more after |
-| General committee member | A fifth vote so the committee never deadlocks. Often a portfolio lead or state rep as well | A few hours a month |
 
 ### Streams and portfolios (picked by the committee each year)
 
-There are two streams, so it's easy to see where to help. Inside each stream, named portfolios each have a lead, so every area has someone who owns it. Leads are appointed by the committee, not elected, and can bring in helpers. Anyone can help in either stream.
+There are two streams, so it's easy to see where to help. Each is led by its elected stream lead on the committee. Inside each stream, named portfolios each have a lead, so every area has someone who owns it. Anyone can apply to lead or help with a portfolio. There's no vote: the committee confirms the leads from the people who applied, and leads can bring in more helpers. Anyone can help in either stream.
 
 **A. Community:** the people side. Getting new players in, celebrating results, and raising the money that makes things happen.
 
@@ -74,11 +78,11 @@ Committee roles are two-year terms, staggered so half the committee changes each
 
 | Elected in odd years (2027, 2029) | Elected in even years (2028, 2030) |
 |-----------------------------------|------------------------------------|
-| Chair, Treasurer | Vice-Chair, Secretary, general member |
+| Chair, Community stream lead, Treasurer | Vice-Chair, Tournament development stream lead, general member, Secretary |
 
 The Chair and Vice-Chair are never new at the same time, and neither are the Secretary and Treasurer. Portfolio leads and state reps are one year, renewed each year.
 
-**The first committee:** the Chair and Treasurer chosen in January 2027 serve until the 2028 AGM. The Vice-Chair, Secretary and general member are up again at the first AGM after we incorporate. When we incorporate, the founding meeting confirms the people already chosen, so nobody has to campaign twice.
+**The first committee:** the Chair and Community stream lead chosen in 2027 serve until the 2028 AGM. The Vice-Chair, Tournament development stream lead and general member are up again at the first AGM after we incorporate. When we incorporate, the founding meeting confirms the people already chosen, so nobody has to campaign twice.
 
 ## Skills pool
 

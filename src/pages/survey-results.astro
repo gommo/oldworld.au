@@ -1,0 +1,345 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+// Kickoff survey summary. Anonymous and high level: no names, no quotes that identify anyone.
+// Source: the form's response export (46 responses, closed 11 Dec 2026). Detail is in private/meetings/.
+
+const total = 46;
+
+const ratingsRaw = [
+  { idea: 'A Masters weekend', desc: 'The top 20 invitational plus an Open anyone can enter, same venue, same weekend.', avg: 4.37, high: 38, low: 4 },
+  { idea: 'Separate Masters for standard and Battle March', desc: 'A standard Masters and a Battle March Masters, each with its own ranking.', avg: 4.2, high: 34, low: 3 },
+  { idea: 'More hobby and painting across the scene', desc: 'Painting competitions, hobby days and narrative events around the country.', avg: 4.11, high: 32, low: 1 },
+  { idea: 'The Masters rules pack sorted early in the new year', desc: 'Format, missions and scoring for the next Masters, published well before it.', avg: 4.06, high: 33, low: 4 },
+  { idea: 'Becoming an incorporated not-for-profit', desc: 'A registered association, so we can hold money, get insurance and apply for grants.', avg: 3.93, high: 29, low: 3 },
+  { idea: 'An agreed comp pack for the year', desc: 'One agreed set of comp and missions that TOs can use all year.', avg: 3.9, high: 32, low: 7 },
+  { idea: 'A minimum event size per state', desc: 'How many players an event needs to count for rankings, set for each state.', avg: 3.74, high: 26, low: 4 },
+  { idea: 'Painting and hobby scores back in some events', desc: 'Hobby and painting scores counting towards results at some events.', avg: 3.65, high: 27, low: 10 },
+  { idea: 'Supporting the WTC team for 2027 and beyond', desc: 'Fundraising, practice games and kit for the national team.', avg: 3.63, high: 23, low: 7 },
+];
+
+const ratings = [...ratingsRaw].sort((a, b) => b.avg - a.avg);
+
+const states = [
+  { name: 'NSW', n: 19 },
+  { name: 'QLD', n: 11 },
+  { name: 'VIC', n: 8 },
+  { name: 'SA', n: 3 },
+  { name: 'WA', n: 2 },
+  { name: 'TAS', n: 1 },
+  { name: 'ACT', n: 1 },
+  { name: 'Overseas', n: 1 },
+];
+
+const involved = [
+  { name: 'Player', n: 44 },
+  { name: 'Painter or hobbyist', n: 22 },
+  { name: 'Tournament organiser', n: 21 },
+  { name: 'Content creator or streamer', n: 5 },
+  { name: 'Played for Australia at the WTC', n: 5 },
+  { name: 'Runs a club or store', n: 4 },
+];
+
+const platform = [
+  { name: 'Discord', n: 23 },
+  { name: 'Either is fine', n: 16 },
+  { name: 'WhatsApp', n: 7 },
+];
+
+const roles = [
+  { name: 'State or territory rep', n: 17 },
+  { name: 'Rankings and rules', n: 16 },
+  { name: 'Masters and events', n: 12 },
+  { name: 'Community and promotion', n: 11 },
+  { name: 'Vice-Chair', n: 8 },
+  { name: 'WTC support', n: 6 },
+  { name: 'Chair', n: 5 },
+  { name: 'Secretary', n: 5 },
+  { name: 'Treasurer', n: 3 },
+  { name: 'Funding and sponsorship', n: 3 },
+];
+
+const themes = [
+  {
+    title: "Battle March shouldn't compete with standard events",
+    text: "The clearest message. Most people want Battle March ranked separately or kept out of the Masters ranking. Nobody asked to keep it mixed. One option to look at: your best 3 standard results plus your best Battle March result.",
+  },
+  {
+    title: 'How event size and rounds count',
+    text: 'Split views. Some feel big one-day events are undervalued against small two-dayers, others want two-dayers worth more. A few want strength of opponent to count. Common ground: event size should matter more, and it needs testing on real data.',
+  },
+  {
+    title: 'Decisions made in the open',
+    text: "People want to know who decides things about the Masters, and why, well before it happens. That's what the committee and a published decisions log are for.",
+  },
+  {
+    title: 'Room for casual players too',
+    text: 'A good number feel ranking every event makes the scene more competitive than they want. Growing the game and bringing people together come before competition in our goals for this reason.',
+  },
+  {
+    title: 'A comp pack and FAQ, but not forced',
+    text: "Plenty want a standard pack and an Australian FAQ. Others like events without comp. An optional pack that TOs can choose to use fits both.",
+  },
+  {
+    title: 'Keep it focused',
+    text: 'Get the basics right first: the rankings, the Masters and the national team. The rest can follow.',
+  },
+];
+
+const pctOf = (n: number) => `${Math.round((n / total) * 100)}%`;
+
+const goAway = [
+  { name: 'No, keep going', n: 32 },
+  { name: "Here's a Snickers", n: 5 },
+  { name: 'Back to your podcast', n: 3 },
+  { name: 'Build a monolith', n: 2 },
+];
+
+const maxOf = (xs: { n: number }[]) => Math.max(...xs.map((x) => x.n));
+
+const time = [
+  { name: 'A few hours a month', n: 22 },
+  { name: 'A few hours a week', n: 8 },
+  { name: 'Skills only, now and then', n: 6 },
+];
+
+// Palette: green and gold first, then outback colours for extra series.
+const C = { mist: '#e6ece7', ink: '#0d2419', green: '#00843d', deep: '#00592b', gold: '#ffc72c', ochre: '#d9733b', sky: '#3f8fc4', gum: '#8fb8a0', grey: '#d3ddd5', red: '#c2452d' };
+
+// Conic-gradient donut from counts.
+const donut = (parts: { n: number; color: string }[]) => {
+  const sum = parts.reduce((a, p) => a + p.n, 0);
+  let at = 0;
+  const stops = parts.map((p) => {
+    const from = (at / sum) * 360;
+    at += p.n;
+    return `${p.color} ${from}deg ${(at / sum) * 360}deg`;
+  });
+  return `background:conic-gradient(${stops.join(',')})`;
+};
+
+const platformParts = [
+  { ...platform[0], color: C.green },
+  { ...platform[1], color: C.gold },
+  { ...platform[2], color: C.sky },
+];
+const timeParts = [
+  { ...time[0], color: C.green },
+  { ...time[1], color: C.gold },
+  { ...time[2], color: C.ochre },
+];
+const goAwayParts = [
+  { ...goAway[0], color: C.green },
+  { ...goAway[1], color: C.gold },
+  { ...goAway[2], color: C.sky },
+  { ...goAway[3], color: C.ochre },
+];
+
+// Simplified Australia, state by state, from rough lon/lat points. Hand-drawn, not survey-accurate.
+type Pt = [number, number];
+const NT_COAST: Pt[] = [[136.8,-15.9],[135.6,-14.9],[135.9,-13.4],[136.9,-12.3],[136.4,-11.9],[135,-12.1],[133.4,-11.6],[132.6,-11.5],[131.9,-11.2],[130.4,-12.4],[130.1,-13.4],[129.4,-14.4]];
+const MURRAY: Pt[] = [[141,-34],[142.4,-34.6],[143.5,-35.2],[144.6,-36],[146,-36],[147.1,-36.1],[148.2,-36.8],[149.98,-37.5]];
+const QLD_NSW: Pt[] = [[141,-29],[148.9,-29],[151.3,-28.9],[152.4,-28.3],[153.55,-28.2]];
+const shapes: Record<string, Pt[]> = {
+  WA: [[129,-14.9],[128,-15],[126.9,-13.8],[125,-14.5],[123.6,-16.3],[122.2,-17.5],[121,-19.5],[118.8,-20.3],[116.7,-20.6],[114.6,-21.8],[113.4,-22.5],[113.7,-24.5],[113.4,-26],[114.2,-27.7],[115,-29.5],[115.6,-31.7],[115.7,-33.3],[115,-34.3],[116.6,-35],[118,-35],[119.9,-34],[121.9,-33.9],[123.6,-33.9],[124.2,-33],[125.9,-32.3],[127.3,-32.2],[129,-31.7]],
+  NT: [[129,-14.9],[129,-26],[138,-26],[138,-16.8],...NT_COAST],
+  SA: [[129,-26],[129,-31.7],[131.1,-31.5],[132.7,-32],[134.2,-32.7],[135.9,-34.8],[137,-33.7],[137.8,-32.6],[137.5,-34.2],[136.8,-35.2],[138.1,-34.2],[138.5,-35.6],[139.6,-36.2],[140.4,-37.6],[141,-38.05],[141,-26]],
+  QLD: [[138,-26],[141,-26],...QLD_NSW,[153.1,-26.5],[152.6,-25.3],[151.2,-23.8],[150.8,-22.6],[149.4,-21.3],[148.3,-20.2],[146.3,-18.9],[145.9,-16.9],[145.3,-15],[144.3,-14.3],[143.5,-12.8],[142.5,-10.7],[141.9,-12.5],[141.6,-15],[141.4,-16.6],[140.6,-17.6],[139.4,-17.4],[138,-16.8]],
+  NSW: [...MURRAY,[150.2,-36.2],[150.9,-34.5],[151.3,-33.6],[152.5,-32.3],[153.1,-30.3],[153.6,-28.6],...[...QLD_NSW].reverse()],
+  VIC: [[141,-38.05],[142.4,-38.4],[143.6,-38.8],[144.9,-38.3],[145.5,-38.6],[146.3,-39.1],[147.6,-37.9],[149.5,-37.8],...[...MURRAY].reverse()],
+  TAS: [[144.6,-40.7],[146.6,-41.1],[148.3,-40.9],[148.3,-42.2],[147.9,-43.2],[146.9,-43.6],[146,-43.5],[145.2,-42.3],[144.7,-41.5]],
+};
+const px = ([lon, lat]: Pt): Pt => [(lon - 112) * 9.1, (-lat - 10) * 10];
+const pathOf = (pts: Pt[]) => 'M' + pts.map((p) => px(p).map((v) => v.toFixed(1)).join(',')).join('L') + 'Z';
+const labelAt: Record<string, Pt> = { WA: [121.5, -25], NT: [133.5, -20.5], SA: [134.8, -29], QLD: [145, -22.5], NSW: [146.8, -32.2], VIC: [144.3, -36.9], TAS: [146.4, -42] };
+const ACT_AT = px([149.1, -35.3]);
+const stateN: Record<string, number> = Object.fromEntries(states.map((s) => [s.name, s.n]));
+const shade = (n: number) => (n ? 0.25 + 0.75 * (n / 19) : 0.08);
+
+const DISCORD = 'M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z';
+
+const involvedColors = [C.green, C.gold, C.ochre, C.sky, C.deep, C.gum];
+---
+
+<Layout title="Survey results" description="What the Australian Old World community said in the kickoff survey.">
+  <section class="relative overflow-hidden bg-au-green-deep text-white">
+    <div class="absolute inset-0 bg-[url(/images/art/knight.jpg)] bg-cover bg-[right_25%]" aria-hidden="true"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-au-green-deep via-au-green-deep/85 to-au-green-deep/10" aria-hidden="true"></div>
+    <div class="relative mx-auto grid max-w-6xl gap-5 px-4 pt-8 pb-8 lg:grid-cols-[1fr_auto] lg:items-end">
+      <div>
+        <p class="text-[13px] font-semibold uppercase tracking-[.16em] text-au-gold">Kickoff survey, December 2026</p>
+        <h1 class="font-display text-[clamp(36px,5.5vw,64px)] font-extrabold uppercase leading-[.95]">What you told us</h1>
+        <p class="mt-2 max-w-[52ch]">
+          {total} of you filled in the survey. Thanks. Here's the high-level picture. We'll go through it together at the kickoff call on Sun 17 Jan.
+        </p>
+      </div>
+      <div class="grid grid-cols-2 gap-2 sm:grid-cols-4 lg:w-[34rem]">
+        <div class="bg-au-green px-3 py-2.5"><p class="font-display text-4xl font-extrabold leading-none">{total}</p><p class="mt-1 text-sm">responses, 7 states and territories</p></div>
+        <div class="bg-au-gold px-3 py-2.5 text-au-ink"><p class="font-display text-4xl font-extrabold leading-none">4.4</p><p class="mt-1 text-sm">for a Masters weekend, the top idea</p></div>
+        <div class="bg-white/10 px-3 py-2.5 ring-1 ring-white/25"><p class="font-display text-4xl font-extrabold leading-none">{pctOf(platform[0].n)}</p><p class="mt-1 text-sm">picked Discord, {pctOf(platform[1].n)} either way</p></div>
+        <div class="bg-white/10 px-3 py-2.5 ring-1 ring-white/25"><p class="font-display text-3xl font-extrabold leading-none">17 Jan</p><p class="mt-1 text-sm">most popular call date (a Sunday)</p></div>
+      </div>
+    </div>
+    <div class="relative h-1.5 bg-au-gold"></div>
+  </section>
+
+  <div class="mx-auto grid max-w-6xl gap-8 px-4 py-6">
+    <section class="grid gap-6 lg:grid-cols-[1fr_19rem]">
+      <div aria-labelledby="ideas">
+        <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-1">
+          <h2 id="ideas" class="font-display text-3xl font-extrabold uppercase">The ideas, ranked</h2>
+          <div class="flex flex-wrap gap-3 text-sm">
+            <span class="flex items-center gap-1"><span class="h-2.5 w-2.5" style={`background:${C.green}`}></span>4 or 5</span>
+            <span class="flex items-center gap-1"><span class="h-2.5 w-2.5" style={`background:${C.grey}`}></span>3 or no answer</span>
+            <span class="flex items-center gap-1"><span class="h-2.5 w-2.5" style={`background:${C.ochre}`}></span>1 or 2</span>
+            <span class="text-au-muted">Average out of 5 on the right</span>
+          </div>
+        </div>
+        <ol class="mt-3 grid gap-1">
+          {ratings.map((r, i) => {
+            const mid = total - r.high - r.low;
+            return (
+              <li class="grid items-center gap-x-3 bg-white px-3 py-2 shadow-sm sm:grid-cols-[1.75rem_minmax(0,24rem)_1fr_2.5rem]">
+                <span class="hidden h-7 w-7 place-items-center rounded-full font-display text-base font-extrabold sm:grid" style={`background:${i < 3 ? C.gold : C.mist};color:${C.ink}`}>{i + 1}</span>
+                <span><span class="block text-base font-semibold leading-snug">{r.idea}</span><span class="block text-sm leading-snug text-au-muted">{r.desc}</span></span>
+                <span class="flex h-6 w-full overflow-hidden" role="img" aria-label={`${r.high} rated it 4 or 5, ${r.low} rated it 1 or 2`}>
+                  <span class="flex items-center pl-1.5 text-xs font-bold text-white" style={`width:${(r.high / total) * 100}%;background:${C.green}`}>{r.high}</span>
+                  <span style={`width:${(mid / total) * 100}%;background:${C.grey}`}></span>
+                  <span class="flex items-center justify-end pr-1 text-xs font-bold text-white" style={`width:${(r.low / total) * 100}%;background:${C.ochre}`}>{r.low}</span>
+                </span>
+                <span class="text-right font-display text-2xl font-extrabold" style={`color:${i < 3 ? C.green : C.deep}`}>{r.avg.toFixed(1)}</span>
+              </li>
+            );
+          })}
+        </ol>
+      </div>
+      <div class="grid content-start gap-3">
+        {[
+          { title: 'Where we talk', parts: platformParts, icon: 'discord' },
+          { title: 'Time you can give', parts: timeParts, icon: 'clock' },
+        ].map((d) => (
+          <div class="flex items-center gap-4 bg-white px-4 py-3 shadow-sm">
+            <div class="relative h-24 w-24 shrink-0 rounded-full" style={donut(d.parts)} role="img" aria-label={d.parts.map((p) => `${p.name} ${p.n}`).join(', ')}>
+              <div class="absolute inset-4 grid place-items-center rounded-full bg-white">
+                {d.icon === 'discord' ? (
+                  <svg viewBox="0 0 24 24" class="h-9 w-9" fill="#5865F2" aria-hidden="true"><path d={DISCORD} /></svg>
+                ) : (
+                  <svg viewBox="0 0 24 24" class="h-9 w-9" fill="none" stroke={C.green} stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
+                )}
+              </div>
+            </div>
+            <div>
+              <h2 class="font-display text-xl font-extrabold uppercase leading-tight">{d.title}</h2>
+              <ul class="mt-1 grid gap-0.5 text-sm">
+                {d.parts.map((p) => (
+                  <li class="flex items-center gap-1.5"><span class="h-2.5 w-2.5 shrink-0" style={`background:${p.color}`}></span>{p.name} <b>{p.n}</b></li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        ))}
+        <div class="flex items-center gap-4 bg-white px-4 py-3 shadow-sm">
+          <div class="relative h-24 w-24 shrink-0 rounded-full" style={donut(goAwayParts)} role="img" aria-label={goAway.map((g) => `${g.name} ${g.n}`).join(', ')}>
+            <div class="absolute inset-4 grid place-items-center rounded-full bg-white text-center text-4xl leading-none" aria-hidden="true">🍫</div>
+          </div>
+          <div>
+            <h2 class="font-display text-xl font-extrabold uppercase leading-tight">Gommo, go away?</h2>
+            <ul class="mt-1 grid gap-0.5 text-sm">
+              {goAwayParts.map((p) => (
+                <li class="flex items-center gap-1.5"><span class="h-2.5 w-2.5 shrink-0" style={`background:${p.color}`}></span>{p.name} <b>{p.n}</b></li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="themes">
+      <div class="flex flex-wrap items-end justify-between gap-x-6">
+        <h2 id="themes" class="font-display text-3xl font-extrabold uppercase">What came up most</h2>
+        <p class="text-base text-au-muted">From the written answers, summarised. Nothing here is decided.</p>
+      </div>
+      <div class="mt-3 grid gap-3 md:grid-cols-2 lg:grid-cols-3">
+        {themes.map((t, i) => (
+          <div class="relative overflow-hidden border-t-4 bg-white px-4 py-3 shadow-sm" style={`border-color:${[C.green, C.gold, C.ochre, C.sky, C.deep, C.gum][i]}`}>
+            <span class="absolute -top-2 right-1 font-display text-6xl font-extrabold text-au-mist" aria-hidden="true">{i + 1}</span>
+            <h3 class="relative font-display text-xl font-extrabold uppercase leading-tight">{t.title}</h3>
+            <p class="relative mt-1 text-base">{t.text}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="grid gap-6 lg:grid-cols-3" aria-label="Who answered">
+      <div>
+        <h2 class="font-display text-2xl font-extrabold uppercase">Where you're from</h2>
+        <svg viewBox="0 0 400 345" class="mt-3 w-full" role="img" aria-label={states.map((x) => `${x.name} ${x.n}`).join(', ')}>
+          {Object.entries(shapes).map(([st, pts]) => (
+            <path d={pathOf(pts)} fill={`rgba(0,132,61,${shade(stateN[st] ?? 0)})`} stroke="#f5f7f3" stroke-width="2" stroke-linejoin="round" />
+          ))}
+          {Object.entries(labelAt).map(([st, ll]) => {
+            const [x, y] = px(ll);
+            const n = stateN[st] ?? 0;
+            const fill = n > 5 ? '#fff' : '#0d2419';
+            return (
+              <g text-anchor="middle" fill={fill}>
+                <text x={x} y={y - 6} font-size={st === 'TAS' ? 9 : 12} font-weight="700" letter-spacing="1" class="font-display">{st}</text>
+                <text x={x} y={y + (st === 'TAS' ? 8 : 18)} font-size={st === 'TAS' ? 14 : 26} font-weight="800" class="font-display">{n}</text>
+              </g>
+            );
+          })}
+          <circle cx={ACT_AT[0]} cy={ACT_AT[1]} r="4" fill="#ffc72c" stroke="#0d2419" stroke-width="1" />
+          <line x1={ACT_AT[0] + 4} y1={ACT_AT[1]} x2="392" y2={ACT_AT[1]} stroke="#0d2419" stroke-width="1" />
+          <text x="396" y={ACT_AT[1] + 4} font-size="11" font-weight="700" text-anchor="end" fill="#0d2419" class="font-display" dy="-6">ACT {stateN.ACT}</text>
+        </svg>
+        <p class="mt-2 text-sm text-au-muted">Plus 1 from overseas. We want to hear more from WA, SA, TAS, the ACT and the NT.</p>
+      </div>
+      <div>
+        <h2 class="font-display text-2xl font-extrabold uppercase">How you're involved</h2>
+        <ul class="mt-3 grid gap-2">
+          {involved.map((s, i) => (
+            <li>
+              <div class="flex justify-between text-sm font-semibold"><span>{s.name}</span><span>{s.n}</span></div>
+              <div class="mt-0.5 h-3 bg-white" aria-hidden="true"><div class="h-3" style={`width:${(s.n / total) * 100}%;background:${involvedColors[i]}`}></div></div>
+            </li>
+          ))}
+        </ul>
+        <p class="mt-2 text-sm text-au-muted">You could pick more than one. Almost half of you run events.</p>
+      </div>
+      <div class="bg-au-green-deep px-4 py-4 text-white">
+        <h2 class="font-display text-2xl font-extrabold uppercase">You put your hands up</h2>
+        <ul class="mt-3 grid gap-1">
+          {roles.map((r) => (
+            <li class="grid grid-cols-[10.5rem_1fr_1.75rem] items-center gap-2 text-sm">
+              <span>{r.name}</span>
+              <span class="h-2.5 bg-white/15" aria-hidden="true"><span class="block h-2.5 bg-au-gold" style={`width:${(r.n / maxOf(roles)) * 100}%`}></span></span>
+              <span class="text-right font-display text-base font-extrabold text-au-gold">{r.n}</span>
+            </li>
+          ))}
+        </ul>
+        <p class="mt-2 text-sm text-white/80">Lots of you ticked more than one. Applications open soon.</p>
+      </div>
+    </section>
+
+    <section class="bg-white px-5 py-4 shadow-sm" aria-labelledby="next">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <h2 id="next" class="font-display text-2xl font-extrabold uppercase">What happens next</h2>
+        <a href="/committee/" class="font-semibold text-au-green-deep underline">See the committee and the roles</a>
+      </div>
+      <ol class="mt-3 grid gap-3 sm:grid-cols-5">
+        {[
+          ['Now', 'Applications open for the committee and portfolios'],
+          ['Sun 3 Jan', 'Applications close'],
+          ['Wed 6 Jan', 'Candidates posted'],
+          ['7 to 14 Jan', 'Vote on any contested committee roles'],
+          ['Sun 17 Jan', 'Kickoff call on Discord'],
+        ].map(([when, what], i) => (
+          <li class="border-t-4 pt-2" style={`border-color:${i === 4 ? C.gold : C.green}`}>
+            <p class="font-display text-lg font-extrabold uppercase">{when}</p>
+            <p class="text-base">{what}</p>
+          </li>
+        ))}
+      </ol>
+    </section>
+  </div>
+</Layout>

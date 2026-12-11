@@ -1,0 +1,36 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ChannelCard from '../components/ChannelCard.astro';
+import { channels } from '../data/channels';
+
+const totalVideos = channels.reduce((a, c) => a + c.videos, 0);
+---
+
+<Layout title="Watch and listen" description="Australian Warhammer: The Old World podcasts and YouTube channels to follow.">
+  <section class="relative overflow-hidden bg-au-green-deep text-white">
+    <div class="absolute inset-0 bg-[url(/images/art/wizard.jpg)] bg-cover bg-[right_30%]" aria-hidden="true"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-au-green-deep via-au-green-deep/80 to-transparent" aria-hidden="true"></div>
+    <div class="relative mx-auto grid max-w-6xl gap-4 px-4 pt-14 pb-10 sm:pt-20">
+      <p class="text-[13px] font-semibold uppercase tracking-[.16em] text-au-gold">Made in Australia</p>
+      <h1 class="font-display text-[clamp(40px,7vw,72px)] font-extrabold uppercase leading-[.95]">Watch and listen</h1>
+      <p class="max-w-[62ch] text-lg">
+        Podcasts and channels made by Australian Old World players. Rumours, tactics, army guides and plenty of talk about our own scene.
+      </p>
+      <div class="mt-2 flex flex-wrap gap-6">
+        <p><span class="font-display text-4xl font-extrabold text-au-gold">{channels.length}</span> <span class="text-white/85">channels</span></p>
+        <p><span class="font-display text-4xl font-extrabold text-au-gold">{totalVideos.toLocaleString('en-AU')}</span> <span class="text-white/85">videos and episodes</span></p>
+      </div>
+    </div>
+  </section>
+
+  <div class="mx-auto grid max-w-6xl gap-10 px-4 py-12">
+    <section class="grid gap-6 md:grid-cols-2">
+      {channels.map((c) => <ChannelCard channel={c} />)}
+    </section>
+
+    <section class="border-l-4 border-au-gold bg-white px-5 py-5">
+      <h2 class="font-display text-2xl font-extrabold uppercase">Make Old World content?</h2>
+      <p class="mt-2 max-w-[70ch]">If you run an Australian podcast, channel or stream and want it listed here, let us know on the Discord.</p>
+    </section>
+  </div>
+</Layout>

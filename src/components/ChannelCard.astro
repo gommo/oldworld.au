@@ -1,0 +1,58 @@
+---
+import type { Channel } from '../data/channels';
+
+interface Props {
+  channel: Channel;
+}
+
+const { channel: c } = Astro.props;
+const fmt = (d: string) =>
+  new Date(`${d}T00:00:00`).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric' });
+const ext = { target: '_blank', rel: 'noopener noreferrer' };
+---
+
+<article class="overflow-hidden bg-white shadow-sm">
+  <div class="relative h-28 bg-au-green-deep sm:h-36">
+    {c.banner ? (
+      <img src={c.banner} alt="" class="h-full w-full object-cover" loading="lazy" />
+    ) : (
+      <div class="h-full w-full bg-[radial-gradient(circle_at_80%_30%,var(--color-au-green)_0%,var(--color-au-green-deep)_70%)]"></div>
+    )}
+    <span class="absolute top-3 right-3 bg-au-gold px-2 py-0.5 font-display text-sm font-extrabold uppercase tracking-wider text-au-ink">{c.kind}</span>
+  </div>
+  <div class="px-5 pb-5">
+    <div class="relative z-10 -mt-10 flex items-end gap-4">
+      <img src={c.avatar} alt="" width="88" height="88" class="h-22 w-22 shrink-0 rounded-full border-4 border-white bg-white shadow" loading="lazy" />
+      <div class="pb-1">
+        <h3 class="font-display text-2xl font-extrabold uppercase leading-none">{c.name}</h3>
+        <p class="text-sm text-au-muted">{c.handle}{c.where && ` · ${c.where}`} · {c.videos} videos</p>
+      </div>
+    </div>
+    <p class="mt-3">{c.tagline}</p>
+
+    <p class="mt-4 text-[13px] font-semibold uppercase tracking-[.16em] text-au-green">Latest</p>
+    <ul class="mt-2 grid grid-cols-3 gap-2">
+      {c.latest.map((v) => (
+        <li>
+          <a href={`https://www.youtube.com/watch?v=${v.id}`} {...ext} class="group block">
+            <span class="relative block overflow-hidden">
+              <img src={`/images/channels/v-${v.id}.jpg`} alt="" class="aspect-video w-full object-cover transition group-hover:scale-105" loading="lazy" />
+              <span class="absolute inset-0 grid place-items-center opacity-0 transition group-hover:opacity-100" aria-hidden="true">
+                <span class="grid h-9 w-9 place-items-center rounded-full bg-au-gold text-au-ink">▶</span>
+              </span>
+            </span>
+            <span class="mt-1 line-clamp-2 text-xs leading-snug group-hover:underline">{v.title}</span>
+            <span class="text-[11px] text-au-muted">{fmt(v.date)}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <div class="mt-4 flex flex-wrap gap-2">
+      <a href={c.url} {...ext} class="bg-au-green px-4 py-2 font-semibold text-white hover:bg-au-green-deep">Watch on YouTube</a>
+      {c.podcast && (
+        <a href={c.podcast} {...ext} class="border-2 border-au-green px-4 py-2 font-semibold text-au-green-deep hover:bg-au-mist">Listen on Spotify</a>
+      )}
+    </div>
+  </div>
+</article>

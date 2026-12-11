@@ -2,63 +2,57 @@
 
 | | |
 |---|---|
-| **When** | TBC once the survey closes on Fri 11 Dec. Most popular so far: Sun 17 Jan, then Sun 13 Dec |
-| **Where** | Online (Discord voice or Google Meet, TBC) |
-| **Chair** | Colin Goudie |
-| **Length** | 85 minutes |
-| **Pre-read** | This repo's README, the committee charter draft, and the open questions |
+| **When** | Sun 17 Jan 2027 (TBC), the most popular date in the survey |
+| **Where** | Online (Discord voice, TBC) |
+| **Chair** | Colin Goudie (interim, until the new Chair is confirmed) |
+| **Length** | 60 minutes |
+| **Pre-read** | The [committee page](https://www.oldworld.au/committee/) and the committee charter draft |
 
 ## Goal of this call
 
-Leave with people in roles and owners for each big piece of work. The detail gets worked out afterwards by the people who own it, not on the call.
+Lock in the core people and roles so things get moving. Everything else on this agenda is a starting point, not set in stone: the people who own each area work out the detail afterwards.
 
-Survey snapshot (27 responses, 7 Dec 2026, so far): strongest support for the Masters weekend (4.5 out of 5), the Masters rules pack early in the new year (4.3), separate Masters for standard and Battle March (4.2) and incorporating (4.1). Discord leads WhatsApp 12 to 7, with 8 happy with either.
+The one thing that can't wait is the Masters. Season 3 scoring and the Masters need to be sorted early in the year, so they get an owner and a date tonight.
+
+Survey snapshot (46 responses, closed 11 Dec 2026): strongest support for the Masters weekend (4.4 out of 5), separate Masters for standard and Battle March (4.2), more hobby and painting (4.1), the Masters rules pack early in the new year (4.1) and incorporating (3.9). Discord 23, WhatsApp 7, either 16.
 
 ## Agenda
 
-1. **Welcome and what tonight decides** (5 min)
-   Two seasons and two Masters done. Tonight we set up the committee and hand out the work, so it doesn't depend on one person.
+1. **Welcome and what the survey said** (8 min)
+   Why we're doing this, then the headline results and common themes. The summary goes up on the website beforehand, so this is a quick recap.
 
-2. **Confirm our purpose** (5 min)
-   Agree the goals and their priority order (see [our goals](../../docs/governance/committee-charter.md#our-goals), also drafted for the website's About page). Every decision after tonight should be guided by them, so they come first.
+2. **The committee and the streams** (17 min)
+   - The elected committee (Chair, Vice-Chair, the two stream leads and a general member): confirm the result. Contested roles are voted on before the call (see [committee applications](committee-applications.md)).
+   - Portfolio leads: confirm from the people who applied, and fill gaps. Confirm the state reps.
+   - The proposed structure: expand or adjust the committee, streams and portfolios if the call wants to.
+   - Where we talk (Discord) and how often we meet.
 
-3. **What the survey said** (10 min)
-   Headline results and the common themes from the free text: separating Battle March, how event size and length should count, a standard comp pack and FAQ, and more transparency in how decisions are made.
+3. **2027 Masters scoring** (12 min)
+   - How Season 3 points work: event size, one-day versus two-day events, the 100-point cap, minimum event size per state.
+   - Agree who owns it and the date a proposal comes back. Not decided on the call.
 
-4. **The committee** (10 min)
-   - Applications close and contested roles are voted on before the call (see [committee applications](committee-applications.md)). The call announces the result, it doesn't run the election.
-   - Confirm the portfolio leads and state reps, and fill any gaps.
-   - How the committee makes and publishes decisions.
+4. **Battle March: inclusion or augmentation** (8 min)
+   - The options, including Jamie Payne's idea: one ranking counting your best 4 results, where the 4th is your best Battle March result. Or a separate ranking and Masters, or none.
+   - Folded into the scoring proposal, same owner and date.
 
-5. **Where we talk** (5 min)
-   Confirm the platform from the vote (Discord is leading) and who sets it up.
+5. **Assigning responsibilities** (10 min)
+   Confirm or change the proposed first jobs (published on the [committee page](https://www.oldworld.au/committee/#first-jobs) so applicants know where it's heading), and put a name against each:
 
-6. **Season 3 rules: who owns it and by when** (15 min)
-   Hand these to the Rankings and rules lead, with a date to bring back a proposal. Agree the priority order, not the answers:
-   - Battle March: separate ranking and Masters, or one ranking counting your best 4 results where the 4th is your best Battle March result
-   - How event size and number of rounds count (one-day versus two-day events, the 100-point cap)
-   - Minimum event size per state
-   - Changes apply back to the start of the season and the rankings are recalculated
+   | Item | Who |
+   |------|-----|
+   | Masters comp and rules pack | Tournament development: Masters and events |
+   | Season 3 scoring, including Battle March | Tournament development: Rankings and rules |
+   | The next Masters: host, date, the invitational and the Open | Tournament development: Masters and events |
+   | Code of conduct | Committee |
+   | Filling the 2027 WTC team, working with Jamie Payne as captain | Tournament development: WTC support |
+   | Old World at Cancon 2028 | Tournament development, with Community and promotion |
+   | Comp pack and Australian FAQ that TOs can choose to use | Tournament development: Rankings and rules |
+   | Hobby and painting events | Community |
+   | Logo and website | Community: Community and promotion |
+   | Sponsors and grants | Community: Funding and sponsorship |
+   | Incorporating: look into it, no decision yet | Committee |
 
-7. **The next Masters** (15 min)
-   - Who's organising it, and working with the people who already had plans for it
-   - The weekend: a 20-player invitational plus an Open
-   - Rules pack (format, missions, scoring) sorted early in the new year, and who writes it
-   - Where and when
-
-8. **Comp pack and FAQ** (5 min)
-   An agreed comp pack and an Australian FAQ that TOs can choose to use. Pick an owner and a starting point.
-
-9. **Old World at Cancon 2028** (5 min)
-   Getting Old World into Cancon in Canberra in January 2028. Who contacts the organisers, what we'd ask for (a tournament, a demo or hobby table, or both), and when they need to hear from us.
-
-10. **Incorporating** (5 min)
-   Agree to look into it and who leads it. No decision tonight.
-
-11. **Parked for the next call** (2 min)
-   WTC team support for 2027, hobby and painting events, logo and website, sponsors. Owners can start early if they want.
-
-12. **Actions and next call** (3 min)
+6. **Actions and next call** (5 min)
 
 ## Actions
 

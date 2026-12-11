@@ -5,10 +5,10 @@ import Layout from '../layouts/Layout.astro';
 
 const committee = [
   { role: 'Chair', what: 'Runs the meetings, keeps things moving and is the public face. Has the final say when the committee is split.', time: 'A few hours a week at busy times' },
-  { role: 'Vice-Chair', what: 'Covers for the Chair, and usually also owns one big project, such as the Masters.', time: 'A few hours a month' },
-  { role: 'Secretary', what: 'Minutes, the decisions log, the member list and the yearly paperwork for the state regulator.', time: 'A few hours a month, more around the AGM' },
-  { role: 'Treasurer', what: 'The bank account (two people approve every payment), the yearly accounts and sponsor money coming in.', time: 'An hour a month until there is money' },
-  { role: 'General member', what: 'A fifth vote so the committee never deadlocks. Often a portfolio lead or state rep as well.', time: 'A few hours a month' },
+  { role: 'Vice-Chair', what: 'Covers for the Chair, and picks up anything that needs an owner between the streams.', time: 'A few hours a month' },
+  { role: 'Community stream lead', what: 'Leads Stream A and its portfolio leads, and speaks for the stream on the committee.', time: 'A few hours a month' },
+  { role: 'Tournament development stream lead', what: 'Leads Stream B and its portfolio leads, and speaks for the stream on the committee.', time: 'A few hours a month, more before a season or Masters' },
+  { role: 'General member', what: 'Brings an extra voice to the table and picks up whatever needs doing, often a state or regional view.', time: 'A few hours a month' },
 ];
 
 const streams = [
@@ -32,15 +32,39 @@ const streams = [
     ],
   },
 ];
+
+// Proposed first jobs. Not agreed: confirmed or changed at the kickoff call.
+const firstJobs = [
+  {
+    who: 'The committee',
+    jobs: ['Code of conduct', 'How decisions get made and published', 'Looking into incorporating (no decision yet)'],
+  },
+  {
+    who: 'Stream B: Tournament development',
+    urgent: true,
+    jobs: [
+      'Season 3 scoring for the 2027 Masters, including how Battle March fits in',
+      'The Masters comp and rules pack, early in the year',
+      'The next Masters: host, date, the invitational and the Open',
+      'Filling the 2027 WTC team, working with captain Jamie Payne',
+      'An optional comp pack and Australian FAQ for TOs',
+      'Old World at Cancon 2028',
+    ],
+  },
+  {
+    who: 'Stream A: Community',
+    jobs: ['Setting up Discord and welcoming people in', 'Hobby and painting events', 'Logo and website', 'Sponsors and grants'],
+  },
+];
 ---
 
-<Layout title="The committee" description="How the Australian Old World committee is set up: an elected committee of five, and portfolios in two streams.">
+<Layout title="The committee" description="How the Australian Old World committee is set up: an elected committee with a lead for each stream, and portfolios in two streams.">
   <section class="bg-au-green-deep text-white">
     <div class="mx-auto grid max-w-6xl gap-4 px-4 pt-14 pb-10 sm:pt-20">
       <p class="text-[13px] font-semibold uppercase tracking-[.16em] text-au-gold">Draft: not yet agreed</p>
       <h1 class="font-display text-[clamp(40px,7vw,72px)] font-extrabold uppercase leading-[.95]">The committee</h1>
       <p class="max-w-[62ch] text-lg">
-        Every role is open from the kickoff call. There are two kinds of role: the elected committee that makes the decisions, and portfolios that run each area of work.
+        Anyone can apply. The committee is elected and makes the decisions. Portfolios do the work in each area, and you just apply for those.
       </p>
     </div>
   </section>
@@ -58,7 +82,7 @@ const streams = [
         </a>
         <div class="border-t-4 border-au-gold bg-white px-5 py-4 shadow-sm">
           <a href="#portfolios" class="hover:underline">
-            <p class="text-[13px] font-semibold uppercase tracking-[.16em] text-au-green">2. Appointed by the committee</p>
+            <p class="text-[13px] font-semibold uppercase tracking-[.16em] text-au-green">2. Apply, no vote</p>
             <p class="font-display text-2xl font-extrabold uppercase">Portfolios</p>
           </a>
           <div class="mt-3 grid gap-3 sm:grid-cols-2">
@@ -79,7 +103,8 @@ const streams = [
     <section id="committee" class="scroll-mt-24">
       <p class="text-[13px] font-semibold uppercase tracking-[.16em] text-au-green">1. Elected</p>
       <h2 class="font-display text-3xl font-extrabold uppercase">The committee</h2>
-      <p class="mt-2 max-w-[70ch]">Five people, small enough to make decisions. Once we incorporate, these are the people legally responsible for the association. Two-year terms, staggered so half the committee changes each year.</p>
+      <p class="mt-2 max-w-[70ch]">Small enough to make decisions, with each stream's lead in the room. Once we incorporate, these are the people legally responsible for the association. Two-year terms, staggered so half the committee changes each year.</p>
+      <p class="mt-2 max-w-[70ch]">For now we're electing five: the Chair, Vice-Chair, the two stream leads and a general member. An odd number, so votes don't tie.</p>
       <ul class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {committee.map((c) => (
           <li class="flex flex-col border-t-4 border-au-green bg-white px-5 py-4 shadow-sm">
@@ -92,9 +117,9 @@ const streams = [
     </section>
 
     <section id="portfolios" class="scroll-mt-24">
-      <p class="text-[13px] font-semibold uppercase tracking-[.16em] text-au-green">2. Appointed by the committee each year</p>
+      <p class="text-[13px] font-semibold uppercase tracking-[.16em] text-au-green">2. Apply, no vote. Leads confirmed by the committee each year</p>
       <h2 class="font-display text-3xl font-extrabold uppercase">Portfolios</h2>
-      <p class="mt-2 max-w-[70ch]">Each portfolio has a named lead who owns that area and can bring in helpers. The portfolios are grouped into two streams, so it's easy to see where you fit. Anyone can help in either stream.</p>
+      <p class="mt-2 max-w-[70ch]">Each stream is led by its stream lead on the committee. Each portfolio has a named lead who owns that area and can bring in helpers. The portfolios are grouped into two streams, so it's easy to see where you fit. Anyone can help in either stream.</p>
       <div class="mt-5 grid gap-5 md:grid-cols-2">
         {streams.map((s) => (
           <article class="bg-white shadow-sm">
@@ -112,6 +137,23 @@ const streams = [
               ))}
             </ul>
           </article>
+        ))}
+      </div>
+    </section>
+
+    <section id="first-jobs" class="scroll-mt-24">
+      <p class="text-[13px] font-semibold uppercase tracking-[.16em] text-au-green">Proposed, not agreed</p>
+      <h2 class="font-display text-3xl font-extrabold uppercase">Where it's heading</h2>
+      <p class="mt-2 max-w-[70ch]">The first jobs we expect each part to pick up, so you know what you'd be signing up for. None of it is set in stone: the kickoff call confirms or changes it. The Masters side is the urgent one.</p>
+      <div class="mt-5 grid gap-5 md:grid-cols-3">
+        {firstJobs.map((f) => (
+          <div class="border-t-4 border-au-green bg-white px-5 py-4 shadow-sm">
+            <h3 class="font-display text-xl font-extrabold uppercase">{f.who}</h3>
+            {f.urgent && <p class="mt-1 text-sm font-semibold text-au-green-deep">Masters work needed early in the year</p>}
+            <ul class="mt-2 list-disc space-y-1 pl-5">
+              {f.jobs.map((j) => <li>{j}</li>)}
+            </ul>
+          </div>
         ))}
       </div>
     </section>
