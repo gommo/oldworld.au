@@ -72,6 +72,22 @@ export const channels: Channel[] = [
     ],
   },
   {
+    slug: 'shady',
+    name: 'Shady Casters',
+    handle: '@TheShadyCasters',
+    url: 'https://www.youtube.com/@TheShadyCasters',
+    tagline: "Tactics, army guides and rules questions. They don't mind a miscast.",
+    kind: 'Guides',
+    videos: 65,
+    avatar: '/images/channels/shady-avatar.jpg',
+    banner: '/images/channels/shady-banner.jpg',
+    latest: [
+      { id: 'c4VoN04JhIc', title: 'Win Before Turn 1: Old World Deployment Guide', date: '2026-12-14' },
+      { id: '2d0kd0CPQHg', title: 'Beastmen Tactics Warhammer the Old World', date: '2026-11-26' },
+      { id: 'jhplfBLRaAI', title: 'Resolving Multiple Units in Combats Wrong? Warhammer The Old World', date: '2026-11-10' },
+    ],
+  },
+  {
     slug: 'dwellers',
     name: 'The Dwellers Below',
     handle: '@TheDwellersBelow',

@@ -1,0 +1,134 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { COMMITTEE_APPLICATIONS } from '../lib/links';
+
+const roles = [
+  { name: 'Chair', what: 'Runs the meetings and speaks for the committee.', time: 'A few hours a week at busy times' },
+  { name: 'Vice-Chair', what: "Covers for the Chair, and takes on jobs that don't belong to either stream.", time: 'A few hours a month' },
+  { name: 'Community stream lead', what: 'Leads the community portfolios and speaks for them on the committee.', time: 'A few hours a month' },
+  { name: 'Tournaments stream lead', what: 'Leads the tournament portfolios and speaks for them on the committee. Busy early in the year getting the Masters ready.', time: 'More before a season or Masters' },
+  { name: 'General member', what: "Takes on jobs as they come up. We'd especially like someone from a smaller scene: SA, WA, TAS, NT or the ACT.", time: 'A few hours a month' },
+];
+
+const streams = [
+  {
+    name: 'Community',
+    portfolios: [
+      ['Community and promotion', 'Socials, Discord, results posts, welcoming new players, regional outreach, and supporting big public events like Cancon.'],
+      ['Funding and sponsorship', 'Sponsors, grants, prize support, fundraising for the Masters and the WTC team.'],
+      ['State and territory reps', 'One for each state and territory. The local contact for players and TOs, and they speak up for their scene.'],
+    ],
+  },
+  {
+    name: 'Tournaments',
+    portfolios: [
+      ['Rankings and rules', 'Season rules, scoring, minimum event size, the comp pack and FAQ.'],
+      ['Masters and events', 'Host bids, the invitational and the Open, working with TOs.'],
+      ['WTC support', 'Works for the captain on travel, kit and practice games. The captain picks the team.'],
+    ],
+  },
+];
+
+const dates = [
+  ['Sun 3 Jan', 'Applications close'],
+  ['Wed 6 Jan', 'Candidates posted'],
+  ['7 to 14 Jan', 'Community vote on contested committee roles'],
+  ['Sun 17 Jan', 'Kickoff call confirms the committee'],
+];
+
+const asked = [
+  'Your name, email, state and OWR handle',
+  'Which committee roles, portfolios or both',
+  'For the committee: about 100 words on why you, and two people who recommend you',
+  'How much time you can give, and any conflicts of interest',
+];
+---
+
+<Layout title="Put your hand up" description="Apply for the Australian Old World committee or a portfolio.">
+  <section class="bg-au-green-deep text-white">
+    <div class="mx-auto grid max-w-5xl gap-4 px-4 pt-14 pb-10 sm:pt-20">
+      <p class="text-[13px] font-semibold uppercase tracking-[.16em] text-au-gold">Applications (DRAFT)</p>
+      <h1 class="font-display text-[clamp(40px,7vw,72px)] font-extrabold uppercase leading-[.95]">Put your hand up</h1>
+      <p class="max-w-[60ch] text-lg">
+        You can apply for a committee role, a portfolio, or both.
+      </p>
+      <p class="max-w-[60ch] border-l-4 border-au-gold bg-white/10 px-4 py-3">
+        Until there's a committee, Colin Goudie is running the applications and the vote. To keep it transparent, the process and the results are shared with the community, and with John Ureta and Michael Ockert (WSWG, hosts of the 2027 Masters in Blacktown) and Jamie Payne (2027 WTC captain).
+      </p>
+    </div>
+  </section>
+
+  <section class="mx-auto grid max-w-5xl gap-12 px-4 py-12">
+    <div class="grid gap-5 md:grid-cols-2">
+      <div class="border-t-4 border-au-green bg-white p-5 shadow-sm sm:p-6">
+        <p class="text-[13px] font-semibold uppercase tracking-[.16em] text-au-green">1. Elected</p>
+        <h2 class="font-display text-3xl font-extrabold uppercase">The committee</h2>
+        <p class="mt-2">The committee's job is to grow Old World in Australia and get more people playing. That means helping new players into the game in every state, getting players together at events like the Masters, running a ranked season people can trust, and backing the national team.</p>
+        <p class="mt-2">There are five of them. They make the decisions and publish the reasons. Anyone can apply. If you're the only one who applies for a role, you're in. If more than one person applies, the community votes. Anyone with an Australian profile on Old World Rankings gets one vote.</p>
+        <ul class="mt-4 grid gap-3">
+          {roles.map((r) => (
+            <li class="border-l-4 border-au-green pl-3">
+              <b class="block">{r.name}</b>
+              <span class="block">{r.what}</span>
+              <span class="block text-sm text-au-muted">{r.time}</span>
+            </li>
+          ))}
+        </ul>
+        <div class="mt-5 bg-au-mist p-4">
+          <b class="block">Two people need to recommend you</b>
+          <p class="mt-1">Each must have played at least one OWR tournament in the last 24 months. We'll message them to confirm, and you can't recommend yourself.</p>
+        </div>
+      </div>
+
+      <div class="border-t-4 border-au-gold bg-white p-5 shadow-sm sm:p-6">
+        <p class="text-[13px] font-semibold uppercase tracking-[.16em] text-au-ink/70">2. Apply, picked by the stream leads</p>
+        <h2 class="font-display text-3xl font-extrabold uppercase">Portfolios</h2>
+        <p class="mt-2">Portfolio leads and helpers do the day-to-day work. There's no election, and you don't need anyone to recommend you. After the kickoff call, the two stream leads go through the applications for their stream and put each portfolio team together, including who leads it.</p>
+        {streams.map((s) => (
+          <div class="mt-4">
+            <p class="font-display text-lg font-extrabold uppercase text-au-green-deep">{s.name} stream</p>
+            <ul class="mt-1 grid gap-3">
+              {s.portfolios.map(([name, what]) => (
+                <li class="border-l-4 border-au-gold pl-3">
+                  <b class="block">{name}</b>
+                  <span class="block">{what}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+        <p class="mt-4 text-sm text-au-muted">After the call, each lead runs their own area and reports back to the committee.</p>
+      </div>
+    </div>
+
+    <div>
+      <h2 class="font-display text-3xl font-extrabold uppercase">Key dates</h2>
+      <ol class="mt-4 grid gap-2.5 sm:grid-cols-4">
+        {dates.map(([when, what]) => (
+          <li class="bg-white px-4 py-3 shadow-sm">
+            <b class="block font-display text-2xl font-extrabold text-au-green-deep">{when}</b>
+            <span class="block">{what}</span>
+          </li>
+        ))}
+      </ol>
+    </div>
+
+    <div>
+      <h2 class="font-display text-3xl font-extrabold uppercase">What we'll ask</h2>
+      <p class="mt-2">It takes about 10 minutes. If you're applying for the committee, ask your two recommenders before you start.</p>
+      <ul class="mt-4 grid gap-2.5 sm:grid-cols-2">
+        {asked.map((a) => (
+          <li class="border-l-4 border-au-gold bg-white px-4 py-3">{a}</li>
+        ))}
+      </ul>
+    </div>
+
+    <div class="text-center">
+      <a href={COMMITTEE_APPLICATIONS} target="_blank" rel="noopener noreferrer" class="inline-block rounded-[3px] border-2 border-au-gold bg-au-gold px-10 py-5 font-display text-2xl font-extrabold uppercase tracking-wide text-au-ink shadow-md transition hover:brightness-105 focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-au-green-deep sm:text-3xl">
+        Apply now
+      </a>
+      <p class="mt-3 text-sm">Closes Sun 3 January.</p>
+      <p class="mx-auto mt-4 max-w-[60ch]">The <a href="/committee/" class="text-au-green-deep underline">committee page</a> explains how the committee, streams and portfolios work together.</p>
+    </div>
+  </section>
+</Layout>

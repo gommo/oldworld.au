@@ -9,6 +9,7 @@ import { COMMUNITY_LINKS } from '../lib/links';
       <p>Not affiliated with Games Workshop. Warhammer: The Old World and its logo are trademarks of Games Workshop Ltd.</p>
     </div>
     <ul class="grid grid-cols-2 gap-x-6 gap-y-1.5">
+      <li><a href="/watch/" class="hover:text-au-gold">Watch and listen</a></li>
       {COMMUNITY_LINKS.map((l) => (
         <li><a href={l.href} target="_blank" rel="noopener noreferrer" class="hover:text-au-gold">{l.label}</a></li>
       ))}

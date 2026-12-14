@@ -16,3 +16,4 @@ export const COMMUNITY_LINKS = [
 
 // Kickoff survey (Google Form). /vote shows "opening soon" if this is empty.
 export const KICKOFF_SURVEY = 'https://docs.google.com/forms/d/e/1FAIpQLSd8IJveTyBtbJDyoKJjWTari5_e6yYwRydX9pURgjDJA1F63A/viewform';
+export const COMMITTEE_APPLICATIONS = 'https://docs.google.com/forms/d/e/1FAIpQLSfNSW2dPDGJvg3Oq3M0MNS7K-ppKtGlgakUYhL65vsnSCFcBw/viewform';

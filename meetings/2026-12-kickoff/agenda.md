@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| **When** | Sun 17 Jan 2027 (TBC), the most popular date in the survey |
-| **Where** | Online (Discord voice, TBC) |
+| **When** | Sun 17 Jan 2027, 7:30pm AEDT, the most popular date in the survey |
+| **Where** | Online video call, link TBD |
 | **Chair** | Colin Goudie (interim, until the new Chair is confirmed) |
 | **Length** | 60 minutes |
 | **Pre-read** | The [committee page](https://www.oldworld.au/committee/) and the committee charter draft |
@@ -23,7 +23,7 @@ Survey snapshot (46 responses, closed 11 Dec 2026): strongest support for the Ma
 
 2. **The committee and the streams** (17 min)
    - The elected committee (Chair, Vice-Chair, the two stream leads and a general member): confirm the result. Contested roles are voted on before the call (see [committee applications](committee-applications.md)).
-   - Portfolio leads: confirm from the people who applied, and fill gaps. Confirm the state reps.
+   - Portfolio leads: confirm from the people who applied, and fill gaps. Any gaps in the state reps (Community stream).
    - The proposed structure: expand or adjust the committee, streams and portfolios if the call wants to.
    - Where we talk (Discord) and how often we meet.
 
@@ -40,13 +40,13 @@ Survey snapshot (46 responses, closed 11 Dec 2026): strongest support for the Ma
 
    | Item | Who |
    |------|-----|
-   | Masters comp and rules pack | Tournament development: Masters and events |
-   | Season 3 scoring, including Battle March | Tournament development: Rankings and rules |
-   | The next Masters: host, date, the invitational and the Open | Tournament development: Masters and events |
+   | Masters comp and rules pack | Tournaments: Masters and events |
+   | Season 3 scoring, including Battle March | Tournaments: Rankings and rules |
+   | The next Masters: host, date, the invitational and the Open | Tournaments: Masters and events |
    | Code of conduct | Committee |
-   | Filling the 2027 WTC team, working with Jamie Payne as captain | Tournament development: WTC support |
-   | Old World at Cancon 2028 | Tournament development, with Community and promotion |
-   | Comp pack and Australian FAQ that TOs can choose to use | Tournament development: Rankings and rules |
+   | Backing the 2027 WTC team (Jamie Payne, as captain, picks it) | Tournaments: WTC support |
+   | Old World at Cancon 2028 | Community |
+   | Comp pack and Australian FAQ that TOs can choose to use | Tournaments: Rankings and rules |
    | Hobby and painting events | Community |
    | Logo and website | Community: Community and promotion |
    | Sponsors and grants | Community: Funding and sponsorship |

@@ -5,8 +5,9 @@ const links = [
   { label: 'Masters', href: '/masters/' },
   { label: 'National Team', href: '/national-team/' },
   { label: 'Committee', href: '/committee/' },
+  { label: 'Watch', href: '/watch/' },
   { label: 'About', href: '/about/' },
-  { label: 'Have your say', href: '/vote/' },
+  { label: 'Apply', href: '/apply/' },
 ];
 ---
 
@@ -24,7 +25,7 @@ const links = [
         Australia
       </span>
     </a>
-    <nav aria-label="Main">
+    <nav aria-label="Main" class="hidden md:block">
       <ul class="flex flex-wrap gap-x-5 gap-y-1 text-[15px] font-semibold">
         {links.map((l) => (
           <li>
@@ -38,5 +39,23 @@ const links = [
         </li>
       </ul>
     </nav>
+    <details class="group md:hidden">
+      <summary class="grid h-10 w-10 cursor-pointer list-none place-items-center rounded border border-white/30 [&::-webkit-details-marker]:hidden" aria-label="Menu">
+        <svg viewBox="0 0 24 24" class="h-6 w-6 group-open:hidden" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        <svg viewBox="0 0 24 24" class="hidden h-6 w-6 group-open:block" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+      </summary>
+      <nav aria-label="Main" class="absolute inset-x-0 top-full border-b-4 border-au-gold bg-au-green-deep shadow-lg">
+        <ul class="mx-auto grid max-w-6xl px-4 py-2 text-lg font-semibold">
+          {links.map((l) => (
+            <li><a href={l.href} class="block border-b border-white/10 py-3">{l.label}</a></li>
+          ))}
+          <li>
+            <a href={OWR_AU_RANKINGS} target="_blank" rel="noopener noreferrer" class="block py-3">
+              Rankings <span class="text-au-gold" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </details>
   </div>
 </header>

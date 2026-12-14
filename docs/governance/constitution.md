@@ -48,7 +48,7 @@ TODO: take this from the model rules, and link it to a separate code of conduct 
 
 ## 8. Committee
 
-- Composition, DRAFT: President (Chair), Vice-President, Community stream lead, Tournament development stream lead, one ordinary member, plus the officers the model rules require (probably Secretary and Treasurer), held either by existing committee members or as extra roles. TODO: decide at incorporation.
+- Composition, DRAFT: President (Chair), Vice-President, Community stream lead, Tournaments stream lead, one ordinary member, plus the officers the model rules require (probably Secretary and Treasurer), held either by existing committee members or as extra roles. TODO: decide at incorporation.
 - Two-year terms, staggered: see [terms](committee-charter.md#terms-draft) in the charter. At the first AGM after incorporation, half the committee stands again so the stagger starts.
 - The committee can appoint portfolio leads and state and territory representatives for one-year terms. They aren't committee members and don't vote at committee meetings.
 - Casual vacancies, quorum, meeting frequency and conflicts of interest: TODO

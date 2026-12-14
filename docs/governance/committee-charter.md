@@ -15,8 +15,6 @@ These are in priority order. When we make a decision, we check it against them, 
 
 **The test for any decision:** does it help more people play, and help them meet each other? If a change makes competition a little tidier but puts people off coming, it's the wrong change.
 
-Life, work and family come first, and the hobby second. If it stops being fun, step back and nobody will mind.
-
 ## Where we're starting from
 
 There has been an Australian committee since early 2025, set up when Australia first sent a rep to the WTC. It has been run informally by a few people. We're now setting it up properly, and anyone can apply for any role, including the ones already filled.
@@ -29,32 +27,33 @@ There are three kinds of role, so the committee stays small enough to make decis
 
 ### The committee (elected)
 
-Five elected now: the Chair, Vice-Chair, a lead for each stream and a general member, an odd number so votes don't tie. Each stream has its lead on the committee, so the streams always have a voice where decisions are made. Once we incorporate, these are the people legally responsible for the association.
+Five elected now: the Chair, Vice-Chair, a lead for each stream and a general member. Each stream has its lead on the committee, so the streams always have a voice where decisions are made. Once we incorporate, these are the people legally responsible for the association.
 
 When we incorporate we'll need the officers the state's model rules require, probably a Secretary and Treasurer. Those might be taken on by people already on the committee, or added as new roles (making seven). We'll decide then. Until then the committee shares those jobs.
 
 | Role | What it involves | Time |
 |------|------------------|------|
-| Chair | Runs the meetings and keeps things moving, is the public face, and has the final say when the committee is split | A few hours a week at busy times |
-| Vice-Chair | Covers for the Chair, and picks up anything that needs an owner between the streams | A few hours a month |
+| Chair | Runs the meetings and speaks for the committee | A few hours a week at busy times |
+| Vice-Chair | Covers for the Chair, and takes on jobs that don't belong to either stream | A few hours a month |
 | Community stream lead | Leads Stream A and its portfolio leads, and speaks for the stream on the committee | A few hours a month |
-| Tournament development stream lead | Leads Stream B and its portfolio leads, and speaks for the stream on the committee | A few hours a month, more before a season or Masters |
-| General member | Brings an extra voice to the table and picks up whatever needs doing, often a state or regional view | A few hours a month |
+| Tournaments stream lead | Leads Stream B and its portfolio leads, and speaks for the stream on the committee | A few hours a month, more before a season or Masters |
+| General member | Takes on jobs as they come up. We'd especially like someone from a smaller scene: SA, WA, TAS, NT or the ACT | A few hours a month |
 | Secretary | Minutes, the decisions log, the member list, and the yearly paperwork for the state regulator. Usually also the public officer | A few hours a month, more around the AGM |
 | Treasurer | The bank account (two people approve every payment), the yearly accounts, and sponsor money coming in | An hour a month until there's money, more after |
 
-### Streams and portfolios (picked by the committee each year)
+### Streams and portfolios (picked by the stream leads each year)
 
-There are two streams, so it's easy to see where to help. Each is led by its elected stream lead on the committee. Inside each stream, named portfolios each have a lead, so every area has someone who owns it. Anyone can apply to lead or help with a portfolio. There's no vote: the committee confirms the leads from the people who applied, and leads can bring in more helpers. Anyone can help in either stream.
+There are two streams, so it's easy to see where to help. Each is led by its elected stream lead on the committee. Inside each stream, named portfolios each have a lead, so every area has someone who owns it. Anyone can apply to lead or help with a portfolio. There's no election: each stream lead goes through the applications for their stream and puts each portfolio team together, including the lead. Leads can bring in more helpers. Anyone can help in either stream.
 
-**A. Community:** the people side. Getting new players in, celebrating results, and raising the money that makes things happen.
+**A. Community:** the people side. Getting new players in, growing the smaller states so they're part of everything, celebrating results, and raising the money that makes things happen.
 
 | Portfolio | What it covers |
 |-----------|----------------|
-| Community and promotion | Socials, Discord, results posts, welcoming new players and regional outreach |
+| Community and promotion | Socials, Discord, results posts, welcoming new players, regional outreach, and supporting big public events like Cancon |
 | Funding and sponsorship | Sponsors, grants, prize support, and fundraising for the Masters and the WTC team |
+| State and territory reps | One for each state and territory. The local contact for players and TOs, and they speak up for their scene |
 
-**B. Tournament development:** the competitive side. A ranking system and a Masters that players trust, and backing the national team.
+**B. Tournaments:** the competitive side. A ranking system and a Masters that players trust, and backing the national team.
 
 | Portfolio | What it covers |
 |-----------|----------------|
@@ -68,9 +67,9 @@ There are two streams, so it's easy to see where to help. Each is led by its ele
 |-----------|----------------|
 | Feedback and complaints | One place for feedback, ideas and complaints, making sure each one gets an answer. Reports straight to the committee, so it's independent of the streams whose work it may be about. See [feedback and complaints](#feedback-and-complaints-draft) |
 
-### State and territory reps (advisory)
+### State and territory reps
 
-One rep per state or territory with an active scene, nominated by the local scene. Reps speak for their local players and are consulted on anything that affects their state, but they aren't on the committee, so it doesn't grow to fifteen people.
+State reps sit in the Community stream, one for each state and territory. They're picked like any other portfolio, and the Community stream lead checks the local players are behind them. Reps speak for their local players and are consulted on anything that affects their state, but they aren't on the committee, so it doesn't grow to fifteen people.
 
 ## Terms (DRAFT)
 
@@ -78,11 +77,11 @@ Committee roles are two-year terms, staggered so half the committee changes each
 
 | Elected in odd years (2027, 2029) | Elected in even years (2028, 2030) |
 |-----------------------------------|------------------------------------|
-| Chair, Community stream lead, Treasurer | Vice-Chair, Tournament development stream lead, general member, Secretary |
+| Chair, Community stream lead, Treasurer | Vice-Chair, Tournaments stream lead, general member, Secretary |
 
 The Chair and Vice-Chair are never new at the same time, and neither are the Secretary and Treasurer. Portfolio leads and state reps are one year, renewed each year.
 
-**The first committee:** the Chair and Community stream lead chosen in 2027 serve until the 2028 AGM. The Vice-Chair, Tournament development stream lead and general member are up again at the first AGM after we incorporate. When we incorporate, the founding meeting confirms the people already chosen, so nobody has to campaign twice.
+**The first committee:** the Chair and Community stream lead chosen in 2027 serve until the 2028 AGM. The Vice-Chair, Tournaments stream lead and general member are up again at the first AGM after we incorporate. When we incorporate, the founding meeting confirms the people already chosen, so nobody has to campaign twice.
 
 ## Skills pool
 
@@ -135,6 +134,6 @@ The Feedback and complaints lead shouldn't also be the Chair, so there's always 
 | Early Dec 2026 | Kickoff survey. All roles open, applications open | All |
 | Jan 2027 | Applications close, vote on contested roles, then the kickoff call | All |
 | TODO | Season 3 rules published | B |
-| TODO | Masters 2027 host bidding opens | B |
+| Done | Masters 2027 host confirmed: WSWG, Blacktown | B |
 | TODO | WTC team announced by the captain | B |
 | TODO | Season 3 ends, Masters 2027 | All |

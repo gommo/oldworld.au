@@ -1,0 +1,37 @@
+---
+import { COMMITTEE_APPLICATIONS } from '../../lib/links';
+
+const kinds = [
+  ['Committee', 'Five elected people who make the calls.'],
+  ['Portfolios', 'Lead or help out in one area.'],
+  ['State reps', 'The go-to person for players and TOs in your state.'],
+];
+---
+
+<section class="border-b-4 border-au-green-deep bg-au-gold text-au-ink">
+  <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:py-16 lg:grid-cols-[1.1fr_1fr] lg:items-center">
+    <div>
+      <p class="text-[13px] font-semibold uppercase tracking-[.16em] text-au-green-deep">Now we're putting the committee together</p>
+      <h2 class="mt-2 font-display text-[clamp(44px,6vw,72px)] font-extrabold uppercase leading-[.92]">Put your hand up</h2>
+      <p class="mt-4 max-w-[48ch] text-lg">
+        Apply for the committee, a portfolio, a state rep spot, or a mix. Applications close Sun 3 January.
+      </p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href={COMMITTEE_APPLICATIONS} target="_blank" rel="noopener noreferrer" class="rounded-[3px] bg-au-green-deep px-6 py-4 text-lg font-semibold text-white focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-au-green-deep">
+          Apply now
+        </a>
+        <a href="/apply/" class="rounded-[3px] border-2 border-au-green-deep px-6 py-4 text-lg font-semibold text-au-green-deep focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-au-green-deep">
+          How it works
+        </a>
+      </div>
+    </div>
+    <ul class="grid gap-3">
+      {kinds.map(([name, what]) => (
+        <li class="border-l-[6px] border-au-green-deep bg-white px-5 py-4 shadow-sm">
+          <p class="font-display text-2xl font-extrabold uppercase leading-none">{name}</p>
+          <p class="mt-1 text-au-muted">{what}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

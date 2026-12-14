@@ -1,19 +1,27 @@
 ---
-import { GALLERY } from '../../data/gallery';
+import { GALLERY, ROTATION } from '../../data/gallery';
 import { AU_DISCORD, AU_DISCORD_SERVER_ID, OWR_AU_RANKINGS } from '../../lib/links';
 import { SITE_IS_DRAFT } from '../../lib/site';
 
 const photo = GALLERY.dwarfs;
+
+// Top three ideas from the kickoff survey (average rating out of 5). Full results: /survey-results/.
+const topAsks = [
+  ['A Masters weekend', 4.37],
+  ['Separate Masters for standard and Battle March', 4.2],
+  ['More hobby and painting', 4.11],
+] as const;
 ---
 
 <section
-  class="relative isolate bg-au-green-deep bg-cover bg-[center_60%] text-white"
+  data-rotate-hero
+  class="relative isolate flow-root bg-au-green-deep bg-cover bg-[center_60%] text-white"
   style={`background-image: url('${photo.image_url}')`}
 >
   <div class="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(0,89,43,.95),rgba(0,132,61,.82))] sm:bg-[linear-gradient(90deg,rgba(0,89,43,.97)_0%,rgba(0,132,61,.88)_45%,rgba(0,132,61,.25)_100%)]"></div>
-  <div class="mx-auto grid max-w-6xl gap-5 px-4 pb-16 pt-14 sm:pb-20 sm:pt-20">
+  <div class="mx-auto grid max-w-6xl gap-4 px-4 pb-10 pt-10 sm:pb-12 sm:pt-12">
     <p class="text-[13px] font-semibold uppercase tracking-[.16em] text-au-gold">Tournaments, Masters and hobby</p>
-    <h1 class="max-w-[13ch] font-display text-[clamp(44px,8vw,96px)] font-extrabold uppercase leading-[.95] text-balance drop-shadow-lg">
+    <h1 class="max-w-[20ch] font-display text-[clamp(40px,6vw,72px)] font-extrabold uppercase leading-[.95] text-balance drop-shadow-lg">
       Home of Australian Old World
     </h1>
     <p class="max-w-[50ch] text-lg sm:text-[19px]">
@@ -32,19 +40,41 @@ const photo = GALLERY.dwarfs;
       </a>
     </div>
   </div>
-  {SITE_IS_DRAFT && (
-    <div class="mx-4 mb-10 max-w-sm rotate-[-4deg] rounded-[4px] border-4 border-[rgb(200,28,28)] bg-white/95 px-6 py-5 text-au-ink shadow-2xl sm:mx-auto lg:absolute lg:right-[7%] lg:top-1/2 lg:mx-0 lg:mb-0 lg:-translate-y-1/2">
-      <p class="font-display text-[clamp(36px,4.5vw,56px)] font-extrabold uppercase leading-none text-[rgb(200,28,28)]">Draft website</p>
-      <p class="mt-3 text-[17px] leading-snug">
-        Everything here is an example while we get set up. Names, rules and links are placeholders, and nothing is agreed yet.
-      </p>
-      <a href="/vote/" class="mt-3 inline-block font-semibold text-au-green-deep underline underline-offset-3">Have your say →</a>
-    </div>
-  )}
-  <a href={photo.url} target="_blank" rel="noopener noreferrer" class="absolute bottom-2.5 right-4 rounded-sm bg-au-ink/70 px-2 py-1 text-xs hover:text-au-gold">
+  <div class="relative mx-4 mb-12 max-w-md rounded-[3px] bg-white p-5 text-au-ink shadow-2xl sm:mx-auto lg:absolute lg:right-[6%] lg:top-1/2 lg:mx-0 lg:mb-0 lg:-translate-y-1/2">
+    {SITE_IS_DRAFT && (
+      <p class="absolute -top-3.5 right-4 rotate-[-3deg] rounded-[3px] border-2 border-[rgb(200,28,28)] bg-white px-2.5 py-0.5 font-display text-lg font-extrabold uppercase text-[rgb(200,28,28)] shadow">Draft website</p>
+    )}
+    <p class="text-[13px] font-semibold uppercase tracking-[.16em] text-au-green">The survey's in</p>
+    <p class="font-display text-[56px] font-extrabold uppercase leading-none text-au-green-deep">Nearly 50</p>
+    <p class="text-[15px] text-au-muted">of you filled it in, all in about a week. Thanks.</p>
+    <p class="mt-4 text-[15px] font-semibold">Top of your list</p>
+    <ol class="mt-1.5 grid gap-1.5">
+      {topAsks.map(([idea, avg], i) => (
+        <li>
+          <div class="flex justify-between gap-3 text-[14px]"><span><span class="font-display font-extrabold text-au-green">{i + 1}.</span> {idea}</span><span class="font-semibold text-au-muted">{avg.toFixed(1)}</span></div>
+          <div class="mt-0.5 h-2 rounded-full bg-au-mist"><div class="h-2 rounded-full bg-au-green" style={`width:${(avg / 5) * 100}%`}></div></div>
+        </li>
+      ))}
+    </ol>
+    <a href="/survey-results/" class="mt-4 inline-block rounded-[3px] bg-au-green-deep px-5 py-3 font-semibold text-white focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-au-gold">See what you said →</a>
+  </div>
+  <a data-rotate-credit href={photo.url} target="_blank" rel="noopener noreferrer" class="absolute bottom-2.5 right-4 rounded-sm bg-au-ink/70 px-2 py-1 text-xs hover:text-au-gold">
     {photo.faction_name} by {photo.painter}
   </a>
 </section>
+
+<script is:inline define:vars={{ pool: ROTATION.map((p) => ({ img: p.image_url, url: p.url, credit: `${p.faction_name} by ${p.painter}`, cap: `${p.faction_name} · ${p.painter}` })) }}>
+  // Shuffle the AU photo pool once per visit: the hero takes the first, the cards below take the rest.
+  const list = pool.slice();
+  for (let i = list.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [list[i], list[j]] = [list[j], list[i]]; }
+  window.__auPhotos = list;
+  const hero = document.querySelector('[data-rotate-hero]');
+  const credit = document.querySelector('[data-rotate-credit]');
+  if (hero && list[0]) {
+    hero.style.backgroundImage = `url('${list[0].img}')`;
+    if (credit) { credit.href = list[0].url; credit.textContent = list[0].credit; }
+  }
+</script>
 
 <script is:inline define:vars={{ serverId: AU_DISCORD_SERVER_ID }}>
   fetch(`https://discord.com/api/guilds/${serverId}/widget.json`)

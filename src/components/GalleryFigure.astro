@@ -6,12 +6,13 @@ interface Props {
   alt: string;
   class?: string;
   eager?: boolean;
+  rotate?: boolean;
 }
 
-const { photo, alt, class: className, eager = false } = Astro.props;
+const { photo, alt, class: className, eager = false, rotate = false } = Astro.props;
 ---
 
-<figure class:list={['relative m-0 overflow-hidden', className]}>
+<figure data-rotate-card={rotate ? '' : undefined} class:list={['relative m-0 overflow-hidden', className]}>
   <img
     src={photo.image_url}
     alt={alt}
