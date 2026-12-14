@@ -7,7 +7,7 @@ export default defineConfig({
   site: 'https://www.oldworld.au',
   // 'ignore' so /apply and /apply/ both work in dev. Netlify already redirects /apply to /apply/ in production.
   trailingSlash: 'ignore',
-  integrations: [sitemap()],
+  integrations: [sitemap({ filter: (page) => !page.includes('/vote/') })],
   vite: {
     plugins: [tailwindcss()],
   },
