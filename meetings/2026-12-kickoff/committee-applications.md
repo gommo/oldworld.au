@@ -77,11 +77,11 @@ Committee (skip if you're not applying for a committee role)
 
 Portfolios
 9. One question per portfolio (Community and promotion, Funding and sponsorship, Rankings and rules, Masters and events, WTC support), each with its stream and a one-line description: Lead or Help, or leave it blank.
-10. Anything you'd bring to them? (optional, not published)
 
-Everyone
-11. How much time can you give? A few hours a month / a few hours a week
-12. Any conflicts of interest? For example you run a store, run events, or work on a tool the community uses. Having one doesn't rule you out, we just publish it.
+Last bits (everyone)
+10. How much time can you give? A few hours a month / a few hours a week
+11. Any conflicts of interest? For example you run a store, run events, or work on a tool the community uses. Having one doesn't rule you out, we just publish it.
+12. What would you bring? Experience, skills, or what you'd like to help with. A few lines is plenty. (optional, not published)
 
 ## Who can vote (DRAFT)
 
