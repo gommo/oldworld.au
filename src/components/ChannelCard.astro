@@ -53,6 +53,9 @@ const ext = { target: '_blank', rel: 'noopener noreferrer' };
       {c.podcast && (
         <a href={c.podcast} {...ext} class="border-2 border-au-green px-4 py-2 font-semibold text-au-green-deep hover:bg-au-mist">Listen on Spotify</a>
       )}
+      {c.shops?.map((sh) => (
+        <a href={sh.url} {...ext} class="border-2 border-au-green px-4 py-2 font-semibold text-au-green-deep hover:bg-au-mist">{sh.label}</a>
+      ))}
     </div>
   </div>
 </article>

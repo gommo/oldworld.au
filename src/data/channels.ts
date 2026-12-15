@@ -19,6 +19,7 @@ export interface Channel {
   banner?: string;
   avatar: string;
   podcast?: string;
+  shops?: { label: string; url: string }[];
   latest: Video[];
 }
 
@@ -49,6 +50,10 @@ export const channels: Channel[] = [
     kind: 'Guides',
     videos: 467,
     avatar: '/images/channels/2plus-avatar.jpg',
+    shops: [
+      { label: "Alex's guides", url: 'https://alexfromtwoplus.gumroad.com/' },
+      { label: "Patrick's guides", url: 'https://paddyfromtwoplus.gumroad.com/' },
+    ],
     latest: [
       { id: '511VR7FKim8', title: 'The FIVE Best Wood Elf Units And How To Play Them (Revisited)', date: '2026-12-10' },
       { id: 'LJFSDzp2VZg', title: 'The High Elf Army I WANT To Play In Warhammer: The Old World', date: '2026-12-07' },
